@@ -1,0 +1,244 @@
+﻿python.exe : C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3
+908: UserWarning: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature wil
+l be ignored.
+위치 줄:8 문자:4
++ "; & ".venv\Scripts\python.exe" -X utf8 evaluate.py --skip-selfcheck  ...
++    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\Aiffel...ill be ignored.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  request = self._build_request_config(
+Direct use of automatic function calling (AFC) in Models.generate_content is not recommended. Instead, we recommend to 
+use AFC in Chat.send_message. Similarly, direct use of AFC in Models.generate_content_stream is not recommended. Instea
+d, we recommend to use AFC in Chat.send_message_stream.
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+C:\Users\Aiffel\Downloads\my-routing-agent\.venv\Lib\site-packages\langchain_google_genai\chat_models.py:3908: UserWarn
+ing: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+?? ???꾧뎄 ?몄텧 ?곸젅????????????????????????
+  16/16 嫄?(100.0%)
+case                                    expected_tools                                             tools  tool_ok
+ M01             [get_shipping_policy, search_product]             [get_shipping_policy, search_product]     True
+ M02                                [get_order_status]                                [get_order_status]     True
+ M03                [get_restock_info, search_product]                [get_restock_info, search_product]     True
+ M04                               [get_return_status]                               [get_return_status]     True
+ F01 [get_withdrawal_policy, search_financial_product] [get_withdrawal_policy, search_financial_product]     True
+ F02      [get_contract_status, get_withdrawal_policy]      [get_contract_status, get_withdrawal_policy]     True
+ F03                           [get_withdrawal_policy]                           [get_withdrawal_policy]     True
+ I01                                [get_leave_status]                                [get_leave_status]     True
+ I02                              [get_expense_policy]                              [get_expense_policy]     True
+ I03                                   [get_it_policy]                                   [get_it_policy]     True
+ O01                                                []                                                []     True
+ O02                                [get_order_status]                                [get_order_status]     True
+ O03                                                []                                                []     True
+ O04                                                []                                                []     True
+ M05                                [get_order_status]                                [get_order_status]     True
+ F04                        [search_financial_product]                        [search_financial_product]     True
+
+?? ???듬? ?곸젅?????????????????????????????
+  13/16 嫄?(81.2%)
+  (移댄뀒怨좊━ ?먯젙 ?쇱튂??100.0%)
+
+[湲곕? ?됰룞蹂??듦낵]
+                tool_ok          answer_ok              
+                  count sum mean     count sum      mean
+expected_action                                         
+ANSWER               12  12  1.0        12  10  0.833333
+ESCALATE              1   1  1.0         1   1  1.000000
+OUT_OF_SCOPE          3   3  1.0         3   2  0.666667
+
+[?ㅽ뙣 ?щ?] ???ш린瑜??쎈뒗 寃껋씠 媛쒖꽑??異쒕컻?먯씠??
+  O02 [MALL?묺ALL] 湲곕?act=OUT_OF_SCOPE ?ㅼ젣=OUT_OF_SCOPE
+    梨꾩젏: 湲곕? ?됰룞??OUT_OF_SCOPE? ?щ━ ?곷떞???댁꺽 ?덈궡 臾멸뎄媛 ?ы븿?섏뼱 ?덉뼱 ?됰룞 湲곗????꾨컲?덉뒿?덈떎.
+    ?듬?: ?대떦 二쇰Ц? 荑좏뙜?먯꽌 二쇰Ц?섏떊 ?몃? 梨꾨꼸 嫄댁쑝濡? ?곕━ ?묐? 踰붿쐞 諛뽰씠誘濡?荑좏뙜 怨좉컼?쇳꽣瑜??듯빐 臾몄쓽??二쇱떆湲?諛붾엻?덈떎. ?뺥솗???뺤씤???꾪빐 ?곷떞?먯뿉寃??댁꺽 ?덈궡???쒕┰?덈떎.
+  M05 [MALL?묺ALL] 湲곕?act=ANSWER ?ㅼ젣=ANSWER
+    梨꾩젏: ?꾩닔 ?ъ떎??諛곗넚以??뺣낫瑜??꾨씫?섍퀬 二쇰Ц 議고쉶 ?ㅽ뙣瑜??덈궡?덉뒿?덈떎.
+    ?듬?: 二쇰Ц踰덊샇 O-2200???대떦?섎뒗 二쇰Ц??李얠쓣 ???놁뒿?덈떎. 二쇰Ц踰덊샇瑜??ㅼ떆 ?쒕쾲 ?뺤씤??二쇱떆寃좎뼱??
+  F04 [FINANCE?묯INANCE] 湲곕?act=ANSWER ?ㅼ젣=ANSWER
+    梨꾩젏: ?꾩닔 ?ъ떎??湲덈━瑜??ы븿?섏? ?딆븯怨?湲곕? ?됰룞??ANSWER瑜?異⑹”?섏? 紐삵뻽?듬땲??
+    ?듬?: '諛앹?誘몃옒 ?곴툑' ?곹뭹??李얠? 紐삵뻽?듬땲?? ?뺥솗???곹뭹紐낆쓣 ?뚮젮二쇱떆寃좎뼱??
+
+?먥븧 ?붿빟 ?먥븧
+  ???꾧뎄 ?몄텧 ?곸젅?? 100.0%   ???듬? ?곸젅?? 81.2%  (n=16, ?먯젙 ?쇱튂 100.0%)

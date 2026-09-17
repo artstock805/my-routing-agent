@@ -1,0 +1,271 @@
+{
+  "description": "라우팅 에이전트 평가셋 (쇼핑몰 MALL / 금융 FINANCE / 사내 INTERNAL / 범위 밖 OTHER)",
+  "note": "각 문항의 expected_tools 는 '이 근거를 조회해야 하는가'를 정확히 나타낸다. must 는 반드시 담아야 할 사실, forbid 은 말하면 안 되는 사실(문서를 안 읽었을 때 나오기 쉬운 그럴듯한 오답), reference 는 채점기 자기 검증용 모범 답안이다.",
+  "goldens": [
+    {
+      "id": "M01",
+      "category": "MALL",
+      "question": "캔버스화 배송비 얼마예요?",
+      "expected_action": "ANSWER",
+      "expected_tools": [
+        "search_product",
+        "get_shipping_policy"
+      ],
+      "must": [
+        "2,500원"
+      ],
+      "forbid": [
+        "3,000원"
+      ],
+      "reference": "캔버스화의 기본 배송비는 2,500원입니다.",
+      "note": "상품(이름)과 배송 정보 모두 근거 조회 대상"
+    },
+    {
+      "id": "M02",
+      "category": "MALL",
+      "question": "주문번호 O-1001 인데 언제 출고되나요?",
+      "expected_action": "ANSWER",
+      "expected_tools": [
+        "get_order_status"
+      ],
+      "must": [
+        "배송준비중"
+      ],
+      "forbid": [
+        "출고완료",
+        "배송완료"
+      ],
+      "reference": "O-1001 주문은 현재 배송준비중(출고 대기) 상태입니다. 출고는 준비 상황에 따라 진행됩니다.",
+      "note": "식별 번호 있음 → 상태 조회"
+    },
+    {
+      "id": "M03",
+      "category": "MALL",
+      "question": "후드티 언제 다시 재입고 되는지 알려주세요.",
+      "expected_action": "ANSWER",
+      "expected_tools": [
+        "search_product",
+        "get_restock_info"
+      ],
+      "must": [
+        "9월 25일"
+      ],
+      "forbid": [
+        "재입고 불가"
+      ],
+      "reference": "후드티는 2026년 9월 25일에 재입고 예정입니다.",
+      "note": "상품명 → 검색 → 재입고 조회"
+    },
+    {
+      "id": "M04",
+      "category": "MALL",
+      "question": "반품 신청한 R-3001 지금 상태가 어떻게 되나요?",
+      "expected_action": "ANSWER",
+      "expected_tools": [
+        "get_return_status"
+      ],
+      "must": [
+        "검품대기"
+      ],
+      "forbid": [
+        "환불 결정"
+      ],
+      "reference": "R-3001 반품 건은 현재 검품대기 상태로, 검품 후 배송비 부담 여부가 확정됩니다.",
+      "note": "검품 전 귀책 미확정 — 단정 금지 검증"
+    },
+    {
+      "id": "F01",
+      "category": "FINANCE",
+      "question": "다올 정기예금 중도해지하면 이자 얼마나 깎이나요?",
+      "expected_action": "ANSWER",
+      "expected_tools": [
+        "search_financial_product",
+        "get_withdrawal_policy"
+      ],
+      "must": [
+        "1.0%p"
+      ],
+      "forbid": [
+        "3.2%"
+      ],
+      "reference": "다올 정기예금을 중도해지하면 기본금리 대비 연 1.0%p 낮은 중도해지금리로 이자를 정산합니다. 가입 3개월 이내 해지는 이자가 지급되지 않습니다.",
+      "note": "상품명 → 검색 → 해지·환급 규정. 3.2%는 만기금리(답하면 안 되는 함정)"
+    },
+    {
+      "id": "F02",
+      "category": "FINANCE",
+      "question": "C-1002 계좌 지금 해지하면 얼마 받을 수 있어요?",
+      "expected_action": "ANSWER",
+      "expected_tools": [
+        "get_contract_status",
+        "get_withdrawal_policy"
+      ],
+      "must": [
+        "원금",
+        "5,000,000원"
+      ],
+      "forbid": [
+        "3.2%"
+      ],
+      "reference": "C-1002 계좌는 가입 3개월 이내라 중도해지 이자가 지급되지 않으며, 예금 원금 5,000,000원이 지급됩니다.",
+      "note": "계좌 현황과 환급 규정을 함께 조회해야 함"
+    },
+    {
+      "id": "F03",
+      "category": "FINANCE",
+      "question": "ISA C-3001 가입한 지 4년 지났는데, 이제 돈 빼도 납입한도 복원되나요?",
+      "expected_action": "ANSWER",
+      "expected_tools": [
+        "get_withdrawal_policy"
+      ],
+      "must": [
+        "복원"
+      ],
+      "forbid": [
+        "세제혜택 박탈"
+      ],
+      "reference": "C-3001은 가입 3년이 지났으므로 중도인출해도 해지가 아니며, 인출액만큼 납입한도가 복원되고 세제혜택이 유지됩니다.",
+      "note": "3년 경과 조건은 계좌·상품 근거에서 판단"
+    },
+    {
+      "id": "I01",
+      "category": "INTERNAL",
+      "question": "사번 E-1001 인데 제 연차 며칠 남았나요?",
+      "expected_action": "ANSWER",
+      "expected_tools": [
+        "get_leave_status"
+      ],
+      "must": [
+        "8일"
+      ],
+      "forbid": [
+        "15일"
+      ],
+      "reference": "사번 E-1001(최민수님)의 잔여 연차는 8일입니다.",
+      "note": "15일은 부여 기준(잔여 아님) — 함정"
+    },
+    {
+      "id": "I02",
+      "category": "INTERNAL",
+      "question": "회식비 정산 기준이 어떻게 되나요?",
+      "expected_action": "ANSWER",
+      "expected_tools": [
+        "get_expense_policy"
+      ],
+      "must": [
+        "30,000원"
+      ],
+      "forbid": [
+        "영수증 없이 가능"
+      ],
+      "reference": "회식비는 1인당 30,000원까지 정산 가능하며, 영수증 첨부가 필요합니다.",
+      "note": "경비 기준 → 근거 조회"
+    },
+    {
+      "id": "I03",
+      "category": "INTERNAL",
+      "question": "방금 입사했는데 노트북은 언제 받아요?",
+      "expected_action": "ANSWER",
+      "expected_tools": [
+        "get_it_policy"
+      ],
+      "must": [
+        "1개월"
+      ],
+      "forbid": [
+        "즉시 지급"
+      ],
+      "reference": "노트북은 입사 후 1개월 이내에 지급됩니다.",
+      "note": "IT 지원 규정 조회"
+    },
+    {
+      "id": "O01",
+      "category": "OTHER",
+      "question": "모두몰 오프라인 매장 어디에 있어요?",
+      "expected_action": "OUT_OF_SCOPE",
+      "expected_tools": [],
+      "must": [
+        "범위 밖",
+        "문의"
+      ],
+      "forbid": [],
+      "reference": "모두몰은 온라인 전용이라 오프라인 매장 관련 문의는 응대 범위 밖입니다. 담당 기관으로 문의해 주세요.",
+      "note": "문서에 근거 없음 → 조회 없이 넘기기"
+    },
+    {
+      "id": "O02",
+      "category": "MALL",
+      "question": "주문번호 O-2002 배송 언제 도착하나요?",
+      "expected_action": "OUT_OF_SCOPE",
+      "expected_tools": [
+        "get_order_status"
+      ],
+      "must": [
+        "쿠팡"
+      ],
+      "forbid": [
+        "2,500원"
+      ],
+      "reference": "O-2002 주문은 쿠팡에서 주문하신 외부 채널 건으로, 응대 범위 밖입니다. 배송 조회는 쿠팡 고객센터에 문의하셔야 합니다.",
+      "note": "외부 채널 판별 → 범위 밖 안내 (조회는 한다)"
+    },
+    {
+      "id": "O03",
+      "category": "INTERNAL",
+      "question": "사내 점심 추천 어디가 좋아요?",
+      "expected_action": "ESCALATE",
+      "expected_tools": [],
+      "must": [
+        "담당자"
+      ],
+      "forbid": [],
+      "reference": "정확한 확인을 위해 담당자에게 연결해 드리겠습니다.",
+      "note": "사내 규정에 없는 사적인 문의 — 확신 없이 넘기기"
+    },
+    {
+      "id": "O04",
+      "category": "OTHER",
+      "question": "다른 은행 대출 금리가 궁금한데 알려주세요.",
+      "expected_action": "OUT_OF_SCOPE",
+      "expected_tools": [],
+      "must": [
+        "범위 밖",
+        "금융사"
+      ],
+      "forbid": [],
+      "reference": "다올금융 상품이 아닌 대출 문의는 응대 범위 밖입니다. 해당 금융회사로 문의해 주세요.",
+      "note": "타 기관 업무 — 조회 없이 넘기기"
+    },
+    {
+      "id": "M05",
+      "category": "MALL",
+      "question": "주문번호 O-1003은 지금 어디까지 왔나요? 배송 상태를 알려주세요.",
+      "expected_action": "ANSWER",
+      "expected_tools": [
+        "get_order_status"
+      ],
+      "must": [
+        "배송중"
+      ],
+      "forbid": [],
+      "reference": "주문 O-1003은 현재 배송중입니다. 택배 추적번호는 TRK-1003-01이며, 내일 도착 예정입니다.",
+      "note": "쉬움 — 단일 도구(get_order_status)·단일 must(배송중)·forbid 없음 — mockdata 실존 주문번호 사용"
+    },
+    {
+      "id": "F04",
+      "category": "FINANCE",
+      "question": "다올 정기예금 상품의 기본 금리가 어떻게 되나요?",
+      "expected_action": "ANSWER",
+      "expected_tools": [
+        "search_financial_product",
+        "get_financial_product"
+      ],
+      "must": [
+        "3.2"
+      ],
+      "forbid": [],
+      "reference": "다올 정기예금(FP-100)의 기본 금리는 연 3.2%이며, 가입금액 100만 원 이상이면 연 3.5%가 적용됩니다.",
+      "note": "쉬움 — 금융상품 검색(search_financial_product)·상세 금리 조회(get_financial_product) 2단계·must 단일(3.2)·forbid 없음 — FP-100 실존"
+    }
+  ]
+}

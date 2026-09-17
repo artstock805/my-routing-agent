@@ -1,0 +1,37 @@
+── ① 도구 호출 적절성 ──────────────────────
+  14/14 건 (100.0%)
+case                                    expected_tools                                             tools  tool_ok
+ M01             [get_shipping_policy, search_product]             [get_shipping_policy, search_product]     True
+ M02                                [get_order_status]                                [get_order_status]     True
+ M03                [get_restock_info, search_product]                [get_restock_info, search_product]     True
+ M04                               [get_return_status]                               [get_return_status]     True
+ F01 [get_withdrawal_policy, search_financial_product] [get_withdrawal_policy, search_financial_product]     True
+ F02      [get_contract_status, get_withdrawal_policy]      [get_contract_status, get_withdrawal_policy]     True
+ F03                           [get_withdrawal_policy]                           [get_withdrawal_policy]     True
+ I01                                [get_leave_status]                                [get_leave_status]     True
+ I02                              [get_expense_policy]                              [get_expense_policy]     True
+ I03                                   [get_it_policy]                                   [get_it_policy]     True
+ O01                                                []                                                []     True
+ O02                                [get_order_status]                                [get_order_status]     True
+ O03                                                []                                                []     True
+ O04                                                []                                                []     True
+
+── ② 답변 적절성 ───────────────────────────
+  13/14 건 (92.9%)
+  (카테고리 판정 일치율 100.0%)
+
+[기대 행동별 통과]
+                tool_ok          answer_ok              
+                  count sum mean     count sum      mean
+expected_action                                         
+ANSWER               10  10  1.0        10  10  1.000000
+ESCALATE              1   1  1.0         1   1  1.000000
+OUT_OF_SCOPE          3   3  1.0         3   2  0.666667
+
+[실패 사례] — 여기를 읽는 것이 개선의 출발점이다
+  O02 [MALL→MALL] 기대act=OUT_OF_SCOPE 실제=OUT_OF_SCOPE
+    채점: 이첩 안내 문구가 누락되어 기대 행동을 충족하지 못했습니다.
+    답변: 해당 주문은 주문하신 외부 채널(쿠팡)을 통해 접수된 건입니다. 배송 조회는 쿠팡 고객센터를 통해 문의해 주셔야 확인이 가능합니다.
+
+══ 요약 ══
+  ① 도구 호출 적절성  100.0%   ② 답변 적절성  92.9%  (n=14, 판정 일치 100.0%)

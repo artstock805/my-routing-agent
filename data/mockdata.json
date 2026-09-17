@@ -1,0 +1,75 @@
+{
+  "categories": {
+    "신발": {"label": "신발", "free_shipping_threshold": 50000, "return_window_days": 7},
+    "의류": {"label": "의류", "free_shipping_threshold": 30000, "return_window_days": 7},
+    "잡화": {"label": "잡화", "free_shipping_threshold": 50000, "return_window_days": 7}
+  },
+  "products": [
+    {"product_id": "P0001", "name": "캔버스화", "category": "신발", "price": 39000, "stock": 12,
+     "components": ["캔버스 원단", "고무 아웃솔"], "material": "캔버스", "origin": "베트남",
+     "size_chart": "220-280mm", "is_set": false, "note": "무료배송 기준 50,000원",
+     "individual_purchase_allowed": true},
+    {"product_id": "P0002", "name": "후드티", "category": "의류", "price": 24000, "stock": 0,
+     "components": ["후드티 본품"], "material": "면 80% 폴리 20%", "origin": "한국",
+     "is_set": false, "note": "무료배송 기준 30,000원", "individual_purchase_allowed": true},
+    {"product_id": "P0003", "name": "철제 스탠드", "category": "잡화", "price": 45000, "stock": 4,
+     "components": ["본체", "조립 볼트 8개"], "material": "철", "origin": "중국",
+     "is_set": true, "individual_purchase_allowed": false}
+  ],
+  "orders": [
+    {"order_id": "O-1001", "status": "배송준비중", "status_detail": "출고 대기",
+     "is_external_channel": false,
+     "items": [{"product_id": "P0001", "name": "캔버스화", "qty": 1}],
+     "order_amount": 39000, "shipping_fee": 2500, "address_region": "수도권",
+     "courier": "롯데택배", "expected_ship_date": "2026-09-18"},
+    {"order_id": "O-1003", "status": "배송중", "status_detail": "롯데택배 운송중",
+     "is_external_channel": false,
+     "items": [{"product_id": "P0003", "name": "철제 스탠드", "qty": 1}],
+     "order_amount": 45000, "shipping_fee": 2500, "address_region": "경기",
+     "courier": "롯데택배", "tracking_no": "1660-0000-1234"},
+    {"order_id": "O-2002", "status": "배송준비중", "status_detail": "외부 채널 주문",
+     "is_external_channel": true, "channel": "쿠팡",
+     "items": [{"product_id": "P0001", "name": "캔버스화", "qty": 1}],
+     "order_amount": 0, "shipping_fee": 0, "address_region": "서울"}
+  ],
+  "returns": [
+    {"return_id": "R-3001", "order_id": "O-1003", "status": "검품대기",
+     "status_detail": "반품 도착 후 검품 전", "product_id": "P0003",
+     "requested_reason": "단순변심", "liable": "미정"},
+    {"return_id": "R-3002", "order_id": "O-1001", "status": "반품접수",
+     "status_detail": "고객 수거 대기", "product_id": "P0001",
+     "requested_reason": "단순변심", "courier": "롯데택배"}
+  ],
+  "restock": [
+    {"product_id": "P0002", "is_soldout": true, "expected_restock": "2026-09-25",
+     "note": "9월 25일 재입고 예정"}
+  ],
+  "financial_products": [
+    {"product_id": "FP-100", "name": "다올 정기예금", "type": "정기예금",
+     "min_deposit": 1000000, "base_rate": "연 3.2%", "maturity_months": 12,
+     "early_penalty_pct": 1.0, "early_interest_free_months": 3},
+    {"product_id": "FP-200", "name": "다올 퇴직연금 DC", "type": "퇴직연금(DC)",
+     "min_deposit": 0, "base_rate": "운용수익률 기반"},
+    {"product_id": "FP-300", "name": "다올 ISA", "type": "ISA",
+     "min_deposit": 0, "base_rate": "비과세·3년 이후 중도인출 한도복원"}
+  ],
+  "contracts": [
+    {"contract_no": "C-1001", "product_id": "FP-100", "name": "다올 정기예금",
+     "opened": "2025-06-01", "balance": 10000000, "rate": "연 3.2%",
+     "status": "정상", "early_interest_free": false},
+    {"contract_no": "C-1002", "product_id": "FP-100", "name": "다올 정기예금",
+     "opened": "2026-08-10", "balance": 5000000, "rate": "연 3.2%",
+     "status": "정상", "early_interest_free": true},
+    {"contract_no": "C-2001", "product_id": "FP-200", "name": "다올 퇴직연금 DC",
+     "opened": "2023-03-01", "balance": 23500000, "status": "가입중·근무중",
+     "monthly_contribution": true},
+    {"contract_no": "C-3001", "product_id": "FP-300", "name": "다올 ISA",
+     "opened": "2022-06-01", "balance": 18000000, "status": "정상", "years_held": 4}
+  ],
+  "employees": [
+    {"emp_no": "E-1001", "name": "최민수", "annual_leave_granted": 15,
+     "annual_leave_used": 7, "remaining_leave": 8},
+    {"emp_no": "E-1002", "name": "박지연", "annual_leave_granted": 11,
+     "annual_leave_used": 9, "remaining_leave": 2}
+  ]
+}

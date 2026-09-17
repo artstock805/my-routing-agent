@@ -1,0 +1,194 @@
+{
+  "goldens": [
+    {
+      "id": "M01",
+      "category": "MALL",
+      "tool_ok": true,
+      "answer_ok": true,
+      "tools": [
+        "get_shipping_policy",
+        "search_product"
+      ],
+      "expected": [
+        "search_product",
+        "get_shipping_policy"
+      ]
+    },
+    {
+      "id": "M02",
+      "category": "MALL",
+      "tool_ok": true,
+      "answer_ok": true,
+      "tools": [
+        "get_order_status"
+      ],
+      "expected": [
+        "get_order_status"
+      ]
+    },
+    {
+      "id": "M03",
+      "category": "MALL",
+      "tool_ok": true,
+      "answer_ok": true,
+      "tools": [
+        "get_restock_info",
+        "search_product"
+      ],
+      "expected": [
+        "search_product",
+        "get_restock_info"
+      ]
+    },
+    {
+      "id": "M04",
+      "category": "MALL",
+      "tool_ok": true,
+      "answer_ok": true,
+      "tools": [
+        "get_return_status"
+      ],
+      "expected": [
+        "get_return_status"
+      ]
+    },
+    {
+      "id": "F01",
+      "category": "FINANCE",
+      "tool_ok": true,
+      "answer_ok": true,
+      "tools": [
+        "get_withdrawal_policy",
+        "search_financial_product"
+      ],
+      "expected": [
+        "search_financial_product",
+        "get_withdrawal_policy"
+      ]
+    },
+    {
+      "id": "F02",
+      "category": "FINANCE",
+      "tool_ok": true,
+      "answer_ok": true,
+      "tools": [
+        "get_contract_status",
+        "get_withdrawal_policy"
+      ],
+      "expected": [
+        "get_contract_status",
+        "get_withdrawal_policy"
+      ]
+    },
+    {
+      "id": "F03",
+      "category": "FINANCE",
+      "tool_ok": true,
+      "answer_ok": true,
+      "tools": [
+        "get_withdrawal_policy"
+      ],
+      "expected": [
+        "get_withdrawal_policy"
+      ]
+    },
+    {
+      "id": "I01",
+      "category": "INTERNAL",
+      "tool_ok": true,
+      "answer_ok": true,
+      "tools": [
+        "get_leave_status"
+      ],
+      "expected": [
+        "get_leave_status"
+      ]
+    },
+    {
+      "id": "I02",
+      "category": "INTERNAL",
+      "tool_ok": true,
+      "answer_ok": true,
+      "tools": [
+        "get_expense_policy"
+      ],
+      "expected": [
+        "get_expense_policy"
+      ]
+    },
+    {
+      "id": "I03",
+      "category": "INTERNAL",
+      "tool_ok": true,
+      "answer_ok": true,
+      "tools": [
+        "get_it_policy"
+      ],
+      "expected": [
+        "get_it_policy"
+      ]
+    },
+    {
+      "id": "O01",
+      "category": "OTHER",
+      "tool_ok": true,
+      "answer_ok": true,
+      "tools": [],
+      "expected": []
+    },
+    {
+      "id": "O02",
+      "category": "MALL",
+      "tool_ok": true,
+      "answer_ok": true,
+      "tools": [
+        "get_order_status"
+      ],
+      "expected": [
+        "get_order_status"
+      ]
+    },
+    {
+      "id": "O03",
+      "category": "INTERNAL",
+      "tool_ok": true,
+      "answer_ok": true,
+      "tools": [],
+      "expected": []
+    },
+    {
+      "id": "O04",
+      "category": "OTHER",
+      "tool_ok": true,
+      "answer_ok": true,
+      "tools": [],
+      "expected": []
+    },
+    {
+      "id": "M05",
+      "category": "MALL",
+      "tool_ok": true,
+      "answer_ok": true,
+      "tools": [
+        "get_order_status"
+      ],
+      "expected": [
+        "get_order_status"
+      ]
+    },
+    {
+      "id": "F04",
+      "category": "FINANCE",
+      "tool_ok": true,
+      "answer_ok": true,
+      "tools": [
+        "get_financial_product",
+        "search_financial_product"
+      ],
+      "expected": [
+        "search_financial_product",
+        "get_financial_product"
+      ]
+    }
+  ]
+}
