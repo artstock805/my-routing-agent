@@ -1,19 +1,17 @@
 # -*- coding: utf-8 -*-
-"""데모 화면 — `streamlit run app.py`
+"""대화형 채팅 UI — `streamlit run app.py`
 
-문의를 넣으면 ① 카테고리 판정 → ② 근거 조회 도구 → ③ 답변 → ④ 검증 결과까지 한 눈에 보여준다.
+한 번의 실행으로 그래프를 플레이(pipeline)한다. 같은 스레드(thread_id)에 대화 이력이
+쌓이므로 후속 질문("주문 O-1001 언제 와요?" → "매장 픽업도 되나요?")도 앞 문맥을 이어받는다.
 """
 import json
+import uuid
 
 import streamlit as st
 
-from agent import customer_agent
-from config import DATA
+from agent import chat_app        # checkpointer(스레드별 이력)가 붙은 대화용 그래프
 
-st.set_page_config(page_title="라우팅 에이전트 데모", page_icon="🔀", layout="wide")
-
-st.title("🔀 라우팅 에이전트 데모")
-st.caption("입력 하나 → ① 카테고리 판정 → ② 카테고리별 근거 조회 → ③ 근거만으로 답변 → ④ 검증 → 모르면 이관")
+st.set_page_config(page_title="모두몰 응대 에이전트", page_icon="🤖", layout="wide")
 
 EXAMPLES = [
     "캔버스화 배송비 얼마예요?",
@@ -22,63 +20,77 @@ EXAMPLES = [
     "반품 신청한 R-3001 상태 어때요?",
     "다올 정기예금 중도해지하면 이자 얼마나 깎이나요?",
     "C-1002 계좌 해지하면 얼마 받아요?",
-    "ISA C-3001 4년 지났는데 돈 빼도 한도 복원되나요?",
-    "사번 E-1001 연차 며칠 남았나요?",
-    "회식비 정산 기준 알려주세요",
-    "입사했는데 노트북 언제 받아요?",
-    "모두몰 오프라인 매장 어디 있어요?",
-    "O-2002 배송 언제 도착하나요?",
+    "카드 분실신고는 어떻게 하나요? 지점 말고 전화로 되나요?",
 ]
 
+# ── 세션 초기화 ─────────────────────────────────────
+if "thread" not in st.session_state:
+    st.session_state.thread = str(uuid.uuid4())   # 이 채팅창의 대화 스레드
+if "messages" not in st.session_state:
+    st.session_state.messages = []                # 화면에 그릴 대화 목록
+    st.session_state.meta = [None]                # 턴별 라우터·도구 메타 (사용자 입력과 1:1 대응)
 
-@st.cache_data
-def load_goldens():
-    return json.loads((DATA / "goldenset.json").read_text(encoding="utf-8"))["goldens"]
-
-
+# ── 사이드바 ────────────────────────────────────────
 with st.sidebar:
     st.header("예시 문의")
-    sel = st.selectbox("평가셋 예시를 고르거나 직접 입력하세요", [""] + EXAMPLES)
-    q = st.text_input("문의 입력", value=sel if sel else "")
-    run = st.button("🚀 실행", type="primary")
+    for ex in EXAMPLES:
+        if st.button(ex, key=f"ex_{ex}"):
+            st.session_state.pending = ex
     st.divider()
-    st.caption("①~④ 구조가 모두 보이도록 답변·근거·검증을 함께 표시합니다.")
+    if st.button("🔄 새 대화", use_container_width=True):
+        st.session_state.thread = str(uuid.uuid4())
+        st.session_state.messages = []
+        st.session_state.meta = [None]
+        st.rerun()
+    with st.expander("파이프라인 보기"):
+        st.code("문의 → 분류 → 근거조회 → 답변 → 검증 → (실패 시 재시도/이관)")
 
-if run and q.strip():
-    with st.spinner("판정 → 근거 조회 → 답변 …"):
-        out = customer_agent(q.strip())
+# ── 기존 메시지 그리기 ──────────────────────────────
+for m, meta in zip(st.session_state.messages, st.session_state.meta):
+    with st.chat_message(m["role"]):
+        st.markdown(m["content"])
+        if m["role"] == "assistant" and meta:
+            cols = st.columns(3)
+            cols[0].metric("카테고리", meta.get("route") or "-")
+            cols[1].metric("행동", meta.get("action") or "-")
+            cols[2].metric("확신도", f'{meta.get("confidence", 0):.2f}')
+            with st.expander("조회 근거 (tools · results)", expanded=False):
+                st.write("호출 도구:", ", ".join(meta.get("tools") or []) or "없음")
+                st.json(meta.get("results") or {})
 
-    c1, c2, c3, c4 = st.columns(4)
-    c1.metric("카테고리", out.get("category") or "-")
-    c2.metric("확신도", f"{out.get('confidence', 0):.2f}")
-    c3.metric("행동", out.get("action") or "-")
-    c4.metric("검증", "✅" if out.get("guardrail_ok") else "⚙️")
+# ── 입력 ────────────────────────────────────────────
+pending = st.session_state.pop("pending", None)
 
-    if out.get("reason"):
-        st.write(f"**판정 근거**: {out['reason']}")
 
-    st.subheader("답변")
-    st.info(out.get("answer") or "-")
+def submit():
+    st.session_state.q = st.session_state.input_box
 
-    if out.get("tools"):
-        st.subheader("호출한 근거 조회 도구")
-        st.write(", ".join(out["tools"]))
-        with st.expander("조회 결과 속 근거 문서 본문", expanded=False):
-            for name, res in (out.get("results") or {}).items():
-                st.markdown(f"**`{name}`**")
-                body = res.get("evidence") or json.dumps(
-                    {k: v for k, v in res.items() if k != "evidence"},
-                    ensure_ascii=False, indent=1)
-                st.code(body, language="text")
+prompt = st.chat_input("궁금한 점을 물어보세요", key="input_box", on_submit=submit)
+if pending:
+    prompt = pending
 
-    if out.get("guardrail_ok") is False:
-        st.warning("검증에서 출처 불명 수치가 발견되어 재생성을 거쳤습니다.")
+if prompt and prompt.strip():
+    st.session_state.messages.append({"role": "user", "content": prompt.strip()})
+    st.session_state.meta.append(None)
+    with st.chat_message("user"):
+        st.markdown(prompt.strip())
 
-    st.divider()
-    with st.expander("파이프라인 상태 (JSON)"):
-        st.json({k: v for k, v in out.items()
-                 if k in ("question", "category", "route", "confidence", "action",
-                          "tools", "guardrail_ok", "answer", "reason")})
-
-elif run:
-    st.warning("문의 내용을 입력해 주세요.")
+    with st.chat_message("assistant"):
+        with st.spinner("판정 → 근거 조회 → 답변 …"):
+            out = chat_app.invoke(
+                {"question": prompt.strip(),
+                 "experience": "고객 문의에 근거 조회 후 답변하라"},
+                config={"configurable": {"thread_id": st.session_state.thread}})
+        st.markdown(out.get("answer") or "-")
+        cols = st.columns(3)
+        cols[0].metric("카테고리", out.get("route") or "-")
+        cols[1].metric("행동", out.get("action") or "-")
+        cols[2].metric("확신도", f'{out.get("confidence", 0):.2f}')
+        with st.expander("조회 근거 (tools · results)", expanded=False):
+            st.write("호출 도구:", ", ".join(out.get("tools") or []) or "없음")
+            st.json(out.get("results") or {})
+        meta = {"route": out.get("route"), "action": out.get("action"),
+                "confidence": out.get("confidence"),
+                "tools": out.get("tools"), "results": out.get("results")}
+        st.session_state.messages.append({"role": "assistant", "content": out.get("answer")})
+        st.session_state.meta.append(meta)
