@@ -1,0 +1,10 @@
+# Runtime dependencies, pinned with upper bounds (resolves MLE-10/SEC-006:
+# v1's requirements.txt used open-ended ">=" constraints with no lock file).
+# hmmlearn is optional at runtime (domain/hmm.py lazy-imports it) but pinned
+# here too since the shipped .venv installs it by default.
+streamlit>=1.64,<2.0
+plotly>=7.1,<8.0
+yfinance>=1.7,<2.0
+pandas>=3.0,<4.0
+numpy>=2.5,<3.0
+hmmlearn>=0.3,<0.4

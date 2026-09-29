@@ -1,0 +1,2571 @@
+{
+  "v1_commit_hash": "c8a3bca5bbdef1eaa0e5b784588b4af130b2da9f",
+  "min_train": 60,
+  "initial_cash": 10000.0,
+  "fee_bps_zero": 0,
+  "fee_bps_nonzero": 10,
+  "fee0": {
+    "daily": [
+      {
+        "date": "2020-03-25T00:00:00",
+        "price": 104.14797947401274,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 10000.0
+      },
+      {
+        "date": "2020-03-26T00:00:00",
+        "price": 103.83093143715791,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9969.56
+      },
+      {
+        "date": "2020-03-27T00:00:00",
+        "price": 104.03126174941349,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9988.79
+      },
+      {
+        "date": "2020-03-30T00:00:00",
+        "price": 104.67430486870404,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 10050.54
+      },
+      {
+        "date": "2020-03-31T00:00:00",
+        "price": 105.45306124772848,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 10125.31
+      },
+      {
+        "date": "2020-04-01T00:00:00",
+        "price": 106.32489027694247,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 10209.02
+      },
+      {
+        "date": "2020-04-02T00:00:00",
+        "price": 105.986545674553,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 10176.53
+      },
+      {
+        "date": "2020-04-03T00:00:00",
+        "price": 105.52930011130739,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 10132.63
+      },
+      {
+        "date": "2020-04-06T00:00:00",
+        "price": 106.47054768489149,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 10223.01
+      },
+      {
+        "date": "2020-04-07T00:00:00",
+        "price": 106.29894452561737,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 10206.53
+      },
+      {
+        "date": "2020-04-08T00:00:00",
+        "price": 104.98300635920101,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 10080.18
+      },
+      {
+        "date": "2020-04-09T00:00:00",
+        "price": 103.83110832947527,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9969.57,
+        "equity": 9969.57
+      },
+      {
+        "date": "2020-04-10T00:00:00",
+        "price": 102.91167518397278,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9969.57,
+        "equity": 9969.57
+      },
+      {
+        "date": "2020-04-13T00:00:00",
+        "price": 103.45561760236842,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9969.57
+      },
+      {
+        "date": "2020-04-14T00:00:00",
+        "price": 103.63415559101254,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9986.78
+      },
+      {
+        "date": "2020-04-15T00:00:00",
+        "price": 104.38352079551012,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 10058.99
+      },
+      {
+        "date": "2020-04-16T00:00:00",
+        "price": 103.96967704367636,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 10019.11
+      },
+      {
+        "date": "2020-04-17T00:00:00",
+        "price": 104.16588605940174,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 10038.02
+      },
+      {
+        "date": "2020-04-20T00:00:00",
+        "price": 104.85103102052096,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 10104.04
+      },
+      {
+        "date": "2020-04-21T00:00:00",
+        "price": 104.55854201266732,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 10075.86
+      },
+      {
+        "date": "2020-04-22T00:00:00",
+        "price": 105.06874787438962,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 10125.03
+      },
+      {
+        "date": "2020-04-23T00:00:00",
+        "price": 104.40688464585125,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 10061.24
+      },
+      {
+        "date": "2020-04-24T00:00:00",
+        "price": 104.05973192410494,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 10027.79
+      },
+      {
+        "date": "2020-04-27T00:00:00",
+        "price": 103.6943573716126,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9992.58
+      },
+      {
+        "date": "2020-04-28T00:00:00",
+        "price": 102.49246711290176,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9876.76,
+        "equity": 9876.76
+      },
+      {
+        "date": "2020-04-29T00:00:00",
+        "price": 103.02369693561101,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9876.76,
+        "equity": 9876.76
+      },
+      {
+        "date": "2020-04-30T00:00:00",
+        "price": 102.57200150721073,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9876.76,
+        "equity": 9876.76
+      },
+      {
+        "date": "2020-05-01T00:00:00",
+        "price": 102.61559783759478,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9876.76,
+        "equity": 9876.76
+      },
+      {
+        "date": "2020-05-04T00:00:00",
+        "price": 103.14104428290655,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9876.76,
+        "equity": 9876.76
+      },
+      {
+        "date": "2020-05-05T00:00:00",
+        "price": 103.63371645012597,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9876.76,
+        "equity": 9876.76
+      },
+      {
+        "date": "2020-05-06T00:00:00",
+        "price": 104.35688135862493,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9876.76
+      },
+      {
+        "date": "2020-05-07T00:00:00",
+        "price": 104.28543651027522,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9870.0
+      },
+      {
+        "date": "2020-05-08T00:00:00",
+        "price": 103.87608915455348,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9831.26
+      },
+      {
+        "date": "2020-05-11T00:00:00",
+        "price": 103.82445665790668,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9826.37
+      },
+      {
+        "date": "2020-05-12T00:00:00",
+        "price": 102.1179187687461,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9664.86
+      },
+      {
+        "date": "2020-05-13T00:00:00",
+        "price": 100.68099844076282,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9528.86,
+        "equity": 9528.86
+      },
+      {
+        "date": "2020-05-14T00:00:00",
+        "price": 99.38787169394492,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9528.86,
+        "equity": 9528.86
+      },
+      {
+        "date": "2020-05-15T00:00:00",
+        "price": 98.43117990219515,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9528.86,
+        "equity": 9528.86
+      },
+      {
+        "date": "2020-05-18T00:00:00",
+        "price": 98.855122089064,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9528.86,
+        "equity": 9528.86
+      },
+      {
+        "date": "2020-05-19T00:00:00",
+        "price": 97.99344361102617,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9528.86,
+        "equity": 9528.86
+      },
+      {
+        "date": "2020-05-20T00:00:00",
+        "price": 97.65286037065079,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9528.86,
+        "equity": 9528.86
+      },
+      {
+        "date": "2020-05-21T00:00:00",
+        "price": 98.9595550627353,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9528.86,
+        "equity": 9528.86
+      },
+      {
+        "date": "2020-05-22T00:00:00",
+        "price": 98.63721181951614,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9528.86,
+        "equity": 9528.86
+      },
+      {
+        "date": "2020-05-25T00:00:00",
+        "price": 99.39718048475999,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9528.86,
+        "equity": 9528.86
+      },
+      {
+        "date": "2020-05-26T00:00:00",
+        "price": 98.5030558067549,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9528.86,
+        "equity": 9528.86
+      },
+      {
+        "date": "2020-05-27T00:00:00",
+        "price": 98.33039595062496,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9528.86,
+        "equity": 9528.86
+      },
+      {
+        "date": "2020-05-28T00:00:00",
+        "price": 97.4298834300073,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9528.86,
+        "equity": 9528.86
+      },
+      {
+        "date": "2020-05-29T00:00:00",
+        "price": 97.12925762024221,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9528.86,
+        "equity": 9528.86
+      },
+      {
+        "date": "2020-06-01T00:00:00",
+        "price": 97.97827060879015,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9528.86,
+        "equity": 9528.86
+      },
+      {
+        "date": "2020-06-02T00:00:00",
+        "price": 96.32929916345907,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9528.86,
+        "equity": 9528.86
+      },
+      {
+        "date": "2020-06-03T00:00:00",
+        "price": 96.77771567459729,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9528.86,
+        "equity": 9528.86
+      },
+      {
+        "date": "2020-06-04T00:00:00",
+        "price": 97.03717124706546,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9528.86,
+        "equity": 9528.86
+      },
+      {
+        "date": "2020-06-05T00:00:00",
+        "price": 96.49127736633316,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9528.86,
+        "equity": 9528.86
+      },
+      {
+        "date": "2020-06-08T00:00:00",
+        "price": 95.13453386219717,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9528.86,
+        "equity": 9528.86
+      },
+      {
+        "date": "2020-06-09T00:00:00",
+        "price": 95.23174392492622,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9528.86,
+        "equity": 9528.86
+      },
+      {
+        "date": "2020-06-10T00:00:00",
+        "price": 94.75725431432677,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9528.86,
+        "equity": 9528.86
+      },
+      {
+        "date": "2020-06-11T00:00:00",
+        "price": 95.00648627317109,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9528.86,
+        "equity": 9528.86
+      },
+      {
+        "date": "2020-06-12T00:00:00",
+        "price": 95.05576194883362,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9528.86,
+        "equity": 9528.86
+      },
+      {
+        "date": "2020-06-15T00:00:00",
+        "price": 96.619586184352,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9528.86,
+        "equity": 9528.86
+      },
+      {
+        "date": "2020-06-16T00:00:00",
+        "price": 96.41751923650175,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9528.86,
+        "equity": 9528.86
+      },
+      {
+        "date": "2020-06-17T00:00:00",
+        "price": 95.46435626559575,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9528.86,
+        "equity": 9528.86
+      },
+      {
+        "date": "2020-06-18T00:00:00",
+        "price": 95.66434909847175,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9528.86,
+        "equity": 9528.86
+      },
+      {
+        "date": "2020-06-19T00:00:00",
+        "price": 95.90380599139323,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9528.86,
+        "equity": 9528.86
+      },
+      {
+        "date": "2020-06-22T00:00:00",
+        "price": 97.24538670947663,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9528.86,
+        "equity": 9528.86
+      },
+      {
+        "date": "2020-06-23T00:00:00",
+        "price": 98.09031700989296,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9528.86,
+        "equity": 9528.86
+      },
+      {
+        "date": "2020-06-24T00:00:00",
+        "price": 98.47053506080817,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9528.86,
+        "equity": 9528.86
+      },
+      {
+        "date": "2020-06-25T00:00:00",
+        "price": 99.95203249942806,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9528.86
+      },
+      {
+        "date": "2020-06-26T00:00:00",
+        "price": 98.80050986903666,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9419.08,
+        "equity": 9419.08
+      },
+      {
+        "date": "2020-06-29T00:00:00",
+        "price": 98.19990520467593,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9419.08,
+        "equity": 9419.08
+      },
+      {
+        "date": "2020-06-30T00:00:00",
+        "price": 97.32340360281762,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9419.08,
+        "equity": 9419.08
+      },
+      {
+        "date": "2020-07-01T00:00:00",
+        "price": 96.97385369043066,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9419.08,
+        "equity": 9419.08
+      },
+      {
+        "date": "2020-07-02T00:00:00",
+        "price": 95.67667430780891,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9419.08,
+        "equity": 9419.08
+      },
+      {
+        "date": "2020-07-03T00:00:00",
+        "price": 96.31518980465499,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9419.08,
+        "equity": 9419.08
+      },
+      {
+        "date": "2020-07-06T00:00:00",
+        "price": 96.13022797535731,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9419.08,
+        "equity": 9419.08
+      },
+      {
+        "date": "2020-07-07T00:00:00",
+        "price": 94.75510779742082,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9419.08,
+        "equity": 9419.08
+      },
+      {
+        "date": "2020-07-08T00:00:00",
+        "price": 93.82580828977338,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9419.08,
+        "equity": 9419.08
+      },
+      {
+        "date": "2020-07-09T00:00:00",
+        "price": 94.14866714869228,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9419.08,
+        "equity": 9419.08
+      },
+      {
+        "date": "2020-07-10T00:00:00",
+        "price": 94.96955475777513,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9419.08,
+        "equity": 9419.08
+      },
+      {
+        "date": "2020-07-13T00:00:00",
+        "price": 96.91396953171659,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9419.08,
+        "equity": 9419.08
+      },
+      {
+        "date": "2020-07-14T00:00:00",
+        "price": 99.80939304541883,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9419.08
+      },
+      {
+        "date": "2020-07-15T00:00:00",
+        "price": 100.25394248157,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9461.03
+      },
+      {
+        "date": "2020-07-16T00:00:00",
+        "price": 99.29656821768093,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9370.68
+      },
+      {
+        "date": "2020-07-17T00:00:00",
+        "price": 97.23109307393904,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9175.76
+      },
+      {
+        "date": "2020-07-20T00:00:00",
+        "price": 97.52099250077386,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9203.12
+      },
+      {
+        "date": "2020-07-21T00:00:00",
+        "price": 96.7604417910813,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9131.35
+      },
+      {
+        "date": "2020-07-22T00:00:00",
+        "price": 96.38828592901766,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9096.23,
+        "equity": 9096.23
+      },
+      {
+        "date": "2020-07-23T00:00:00",
+        "price": 95.82884263238242,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9096.23,
+        "equity": 9096.23
+      },
+      {
+        "date": "2020-07-24T00:00:00",
+        "price": 95.72273179960747,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9096.23,
+        "equity": 9096.23
+      },
+      {
+        "date": "2020-07-27T00:00:00",
+        "price": 96.7776040531708,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9096.23,
+        "equity": 9096.23
+      },
+      {
+        "date": "2020-07-28T00:00:00",
+        "price": 96.95879457947417,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9096.23,
+        "equity": 9096.23
+      },
+      {
+        "date": "2020-07-29T00:00:00",
+        "price": 96.8341519761641,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9096.23,
+        "equity": 9096.23
+      },
+      {
+        "date": "2020-07-30T00:00:00",
+        "price": 95.86521592966926,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9096.23,
+        "equity": 9096.23
+      },
+      {
+        "date": "2020-07-31T00:00:00",
+        "price": 94.30143196733344,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9096.23,
+        "equity": 9096.23
+      },
+      {
+        "date": "2020-08-03T00:00:00",
+        "price": 93.87210734094846,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9096.23,
+        "equity": 9096.23
+      },
+      {
+        "date": "2020-08-04T00:00:00",
+        "price": 93.84978481385428,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9096.23,
+        "equity": 9096.23
+      },
+      {
+        "date": "2020-08-05T00:00:00",
+        "price": 95.55239820192274,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9096.23,
+        "equity": 9096.23
+      },
+      {
+        "date": "2020-08-06T00:00:00",
+        "price": 95.70566714361854,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9096.23,
+        "equity": 9096.23
+      },
+      {
+        "date": "2020-08-07T00:00:00",
+        "price": 96.67984084379493,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9096.23,
+        "equity": 9096.23
+      },
+      {
+        "date": "2020-08-10T00:00:00",
+        "price": 96.22718957304498,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9096.23,
+        "equity": 9096.23
+      },
+      {
+        "date": "2020-08-11T00:00:00",
+        "price": 95.1222128579829,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9096.23,
+        "equity": 9096.23
+      },
+      {
+        "date": "2020-08-12T00:00:00",
+        "price": 94.23685511688018,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9096.23,
+        "equity": 9096.23
+      },
+      {
+        "date": "2020-08-13T00:00:00",
+        "price": 93.58396808782199,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9096.23,
+        "equity": 9096.23
+      },
+      {
+        "date": "2020-08-14T00:00:00",
+        "price": 95.62590776075776,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9096.23,
+        "equity": 9096.23
+      },
+      {
+        "date": "2020-08-17T00:00:00",
+        "price": 94.87212367236053,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9096.23,
+        "equity": 9096.23
+      },
+      {
+        "date": "2020-08-18T00:00:00",
+        "price": 95.6996661808768,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9096.23,
+        "equity": 9096.23
+      },
+      {
+        "date": "2020-08-19T00:00:00",
+        "price": 94.86791336527287,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9096.23,
+        "equity": 9096.23
+      },
+      {
+        "date": "2020-08-20T00:00:00",
+        "price": 95.7845375607653,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9096.23,
+        "equity": 9096.23
+      },
+      {
+        "date": "2020-08-21T00:00:00",
+        "price": 96.18282219623894,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9096.23,
+        "equity": 9096.23
+      },
+      {
+        "date": "2020-08-24T00:00:00",
+        "price": 96.06109538470685,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9096.23,
+        "equity": 9096.23
+      },
+      {
+        "date": "2020-08-25T00:00:00",
+        "price": 96.05075734053739,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9096.23,
+        "equity": 9096.23
+      },
+      {
+        "date": "2020-08-26T00:00:00",
+        "price": 95.45251484613377,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9096.23,
+        "equity": 9096.23
+      },
+      {
+        "date": "2020-08-27T00:00:00",
+        "price": 95.90802114404477,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9096.23,
+        "equity": 9096.23
+      },
+      {
+        "date": "2020-08-28T00:00:00",
+        "price": 95.50129277421476,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9096.23,
+        "equity": 9096.23
+      },
+      {
+        "date": "2020-08-31T00:00:00",
+        "price": 94.36627251777955,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9096.23,
+        "equity": 9096.23
+      },
+      {
+        "date": "2020-09-01T00:00:00",
+        "price": 93.19595793146358,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9096.23,
+        "equity": 9096.23
+      },
+      {
+        "date": "2020-09-02T00:00:00",
+        "price": 93.38495305804464,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9096.23,
+        "equity": 9096.23
+      },
+      {
+        "date": "2020-09-03T00:00:00",
+        "price": 94.8997567756363,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9096.23,
+        "equity": 9096.23
+      },
+      {
+        "date": "2020-09-04T00:00:00",
+        "price": 95.0802297422748,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9096.23,
+        "equity": 9096.23
+      },
+      {
+        "date": "2020-09-07T00:00:00",
+        "price": 94.9959895582298,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9096.23,
+        "equity": 9096.23
+      },
+      {
+        "date": "2020-09-08T00:00:00",
+        "price": 95.29648599820375,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9096.23,
+        "equity": 9096.23
+      },
+      {
+        "date": "2020-09-09T00:00:00",
+        "price": 96.57819145025584,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9096.23
+      },
+      {
+        "date": "2020-09-10T00:00:00",
+        "price": 96.81934112743592,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9118.94
+      },
+      {
+        "date": "2020-09-11T00:00:00",
+        "price": 96.45123145248623,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9084.27,
+        "equity": 9084.27
+      },
+      {
+        "date": "2020-09-14T00:00:00",
+        "price": 97.55344621779918,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9084.27
+      },
+      {
+        "date": "2020-09-15T00:00:00",
+        "price": 98.00200704741647,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9126.04
+      },
+      {
+        "date": "2020-09-16T00:00:00",
+        "price": 99.54855533553584,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9270.06
+      },
+      {
+        "date": "2020-09-17T00:00:00",
+        "price": 99.76105361650765,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9289.84
+      },
+      {
+        "date": "2020-09-18T00:00:00",
+        "price": 98.57652720944657,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9179.54
+      },
+      {
+        "date": "2020-09-21T00:00:00",
+        "price": 97.26620300715037,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9057.52,
+        "equity": 9057.52
+      },
+      {
+        "date": "2020-09-22T00:00:00",
+        "price": 98.91499647479914,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9057.52
+      },
+      {
+        "date": "2020-09-23T00:00:00",
+        "price": 100.66493404138293,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9217.76
+      },
+      {
+        "date": "2020-09-24T00:00:00",
+        "price": 100.51453309113126,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9203.99
+      },
+      {
+        "date": "2020-09-25T00:00:00",
+        "price": 100.16015468253842,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9171.54
+      },
+      {
+        "date": "2020-09-28T00:00:00",
+        "price": 101.66518302411922,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9309.35
+      },
+      {
+        "date": "2020-09-29T00:00:00",
+        "price": 100.57607816687722,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9209.62
+      },
+      {
+        "date": "2020-09-30T00:00:00",
+        "price": 99.71011913125996,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9130.33
+      },
+      {
+        "date": "2020-10-01T00:00:00",
+        "price": 100.38375943566022,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9192.01
+      },
+      {
+        "date": "2020-10-02T00:00:00",
+        "price": 100.01842153132027,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9158.56
+      },
+      {
+        "date": "2020-10-05T00:00:00",
+        "price": 100.04330734296767,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9160.84
+      }
+    ],
+    "ledger": [
+      {
+        "date": "2020-03-25T00:00:00",
+        "action": "LONG",
+        "price": 104.148,
+        "qty": 96.017225,
+        "notional": 10000.0,
+        "fee": 0.0,
+        "cash": 0.0,
+        "equity": 10000.0
+      },
+      {
+        "date": "2020-04-09T00:00:00",
+        "action": "LONG\u2192\ud604\uae08",
+        "price": 103.8311,
+        "qty": 0.0,
+        "notional": 0.0,
+        "fee": 0.0,
+        "cash": 9969.57,
+        "equity": 9969.57
+      },
+      {
+        "date": "2020-04-13T00:00:00",
+        "action": "LONG",
+        "price": 103.4556,
+        "qty": 96.365718,
+        "notional": 9969.57,
+        "fee": 0.0,
+        "cash": 0.0,
+        "equity": 9969.57
+      },
+      {
+        "date": "2020-04-28T00:00:00",
+        "action": "LONG\u2192\ud604\uae08",
+        "price": 102.4925,
+        "qty": 0.0,
+        "notional": 0.0,
+        "fee": 0.0,
+        "cash": 9876.76,
+        "equity": 9876.76
+      },
+      {
+        "date": "2020-05-06T00:00:00",
+        "action": "LONG",
+        "price": 104.3569,
+        "qty": 94.644072,
+        "notional": 9876.76,
+        "fee": 0.0,
+        "cash": 0.0,
+        "equity": 9876.76
+      },
+      {
+        "date": "2020-05-13T00:00:00",
+        "action": "LONG\u2192\ud604\uae08",
+        "price": 100.681,
+        "qty": 0.0,
+        "notional": 0.0,
+        "fee": 0.0,
+        "cash": 9528.86,
+        "equity": 9528.86
+      },
+      {
+        "date": "2020-06-25T00:00:00",
+        "action": "LONG",
+        "price": 99.952,
+        "qty": 95.334326,
+        "notional": 9528.86,
+        "fee": 0.0,
+        "cash": 0.0,
+        "equity": 9528.86
+      },
+      {
+        "date": "2020-06-26T00:00:00",
+        "action": "LONG\u2192\ud604\uae08",
+        "price": 98.8005,
+        "qty": 0.0,
+        "notional": 0.0,
+        "fee": 0.0,
+        "cash": 9419.08,
+        "equity": 9419.08
+      },
+      {
+        "date": "2020-07-14T00:00:00",
+        "action": "LONG",
+        "price": 99.8094,
+        "qty": 94.370678,
+        "notional": 9419.08,
+        "fee": 0.0,
+        "cash": 0.0,
+        "equity": 9419.08
+      },
+      {
+        "date": "2020-07-22T00:00:00",
+        "action": "LONG\u2192\ud604\uae08",
+        "price": 96.3883,
+        "qty": 0.0,
+        "notional": 0.0,
+        "fee": 0.0,
+        "cash": 9096.23,
+        "equity": 9096.23
+      },
+      {
+        "date": "2020-09-09T00:00:00",
+        "action": "LONG",
+        "price": 96.5782,
+        "qty": 94.185113,
+        "notional": 9096.23,
+        "fee": 0.0,
+        "cash": 0.0,
+        "equity": 9096.23
+      },
+      {
+        "date": "2020-09-11T00:00:00",
+        "action": "LONG\u2192\ud604\uae08",
+        "price": 96.4512,
+        "qty": 0.0,
+        "notional": 0.0,
+        "fee": 0.0,
+        "cash": 9084.27,
+        "equity": 9084.27
+      },
+      {
+        "date": "2020-09-14T00:00:00",
+        "action": "LONG",
+        "price": 97.5534,
+        "qty": 93.120955,
+        "notional": 9084.27,
+        "fee": 0.0,
+        "cash": 0.0,
+        "equity": 9084.27
+      },
+      {
+        "date": "2020-09-21T00:00:00",
+        "action": "LONG\u2192\ud604\uae08",
+        "price": 97.2662,
+        "qty": 0.0,
+        "notional": 0.0,
+        "fee": 0.0,
+        "cash": 9057.52,
+        "equity": 9057.52
+      },
+      {
+        "date": "2020-09-22T00:00:00",
+        "action": "LONG",
+        "price": 98.915,
+        "qty": 91.568742,
+        "notional": 9057.52,
+        "fee": 0.0,
+        "cash": 0.0,
+        "equity": 9057.52
+      }
+    ],
+    "metrics": {
+      "initial_cash": 10000.0,
+      "final_equity": 9160.84,
+      "total_return_pct": -8.39,
+      "buy_hold_return_pct": -3.94,
+      "cagr_pct": -15.21,
+      "sharpe": -1.974,
+      "mdd_pct": -11.4,
+      "n_round_trips": 7,
+      "win_rate_pct": 0.0,
+      "avg_trade_pnl": -134.64,
+      "total_fees": -942.48,
+      "years": 0.5
+    }
+  },
+  "fee_nonzero": {
+    "daily": [
+      {
+        "date": "2020-03-25T00:00:00",
+        "price": 104.14797947401274,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9990.01
+      },
+      {
+        "date": "2020-03-26T00:00:00",
+        "price": 103.83093143715791,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9959.6
+      },
+      {
+        "date": "2020-03-27T00:00:00",
+        "price": 104.03126174941349,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9978.81
+      },
+      {
+        "date": "2020-03-30T00:00:00",
+        "price": 104.67430486870404,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 10040.5
+      },
+      {
+        "date": "2020-03-31T00:00:00",
+        "price": 105.45306124772848,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 10115.2
+      },
+      {
+        "date": "2020-04-01T00:00:00",
+        "price": 106.32489027694247,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 10198.82
+      },
+      {
+        "date": "2020-04-02T00:00:00",
+        "price": 105.986545674553,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 10166.37
+      },
+      {
+        "date": "2020-04-03T00:00:00",
+        "price": 105.52930011130739,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 10122.51
+      },
+      {
+        "date": "2020-04-06T00:00:00",
+        "price": 106.47054768489149,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 10212.79
+      },
+      {
+        "date": "2020-04-07T00:00:00",
+        "price": 106.29894452561737,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 10196.33
+      },
+      {
+        "date": "2020-04-08T00:00:00",
+        "price": 104.98300635920101,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 10070.11
+      },
+      {
+        "date": "2020-04-09T00:00:00",
+        "price": 103.83110832947527,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9949.66,
+        "equity": 9949.66
+      },
+      {
+        "date": "2020-04-10T00:00:00",
+        "price": 102.91167518397278,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9949.66,
+        "equity": 9949.66
+      },
+      {
+        "date": "2020-04-13T00:00:00",
+        "price": 103.45561760236842,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9939.72
+      },
+      {
+        "date": "2020-04-14T00:00:00",
+        "price": 103.63415559101254,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9956.87
+      },
+      {
+        "date": "2020-04-15T00:00:00",
+        "price": 104.38352079551012,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 10028.87
+      },
+      {
+        "date": "2020-04-16T00:00:00",
+        "price": 103.96967704367636,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9989.11
+      },
+      {
+        "date": "2020-04-17T00:00:00",
+        "price": 104.16588605940174,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 10007.96
+      },
+      {
+        "date": "2020-04-20T00:00:00",
+        "price": 104.85103102052096,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 10073.78
+      },
+      {
+        "date": "2020-04-21T00:00:00",
+        "price": 104.55854201266732,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 10045.68
+      },
+      {
+        "date": "2020-04-22T00:00:00",
+        "price": 105.06874787438962,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 10094.7
+      },
+      {
+        "date": "2020-04-23T00:00:00",
+        "price": 104.40688464585125,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 10031.11
+      },
+      {
+        "date": "2020-04-24T00:00:00",
+        "price": 104.05973192410494,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9997.76
+      },
+      {
+        "date": "2020-04-27T00:00:00",
+        "price": 103.6943573716126,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9962.65
+      },
+      {
+        "date": "2020-04-28T00:00:00",
+        "price": 102.49246711290176,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9837.33,
+        "equity": 9837.33
+      },
+      {
+        "date": "2020-04-29T00:00:00",
+        "price": 103.02369693561101,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9837.33,
+        "equity": 9837.33
+      },
+      {
+        "date": "2020-04-30T00:00:00",
+        "price": 102.57200150721073,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9837.33,
+        "equity": 9837.33
+      },
+      {
+        "date": "2020-05-01T00:00:00",
+        "price": 102.61559783759478,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9837.33,
+        "equity": 9837.33
+      },
+      {
+        "date": "2020-05-04T00:00:00",
+        "price": 103.14104428290655,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9837.33,
+        "equity": 9837.33
+      },
+      {
+        "date": "2020-05-05T00:00:00",
+        "price": 103.63371645012597,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9837.33,
+        "equity": 9837.33
+      },
+      {
+        "date": "2020-05-06T00:00:00",
+        "price": 104.35688135862493,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9827.5
+      },
+      {
+        "date": "2020-05-07T00:00:00",
+        "price": 104.28543651027522,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9820.78
+      },
+      {
+        "date": "2020-05-08T00:00:00",
+        "price": 103.87608915455348,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9782.23
+      },
+      {
+        "date": "2020-05-11T00:00:00",
+        "price": 103.82445665790668,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9777.37
+      },
+      {
+        "date": "2020-05-12T00:00:00",
+        "price": 102.1179187687461,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9616.66
+      },
+      {
+        "date": "2020-05-13T00:00:00",
+        "price": 100.68099844076282,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9471.86,
+        "equity": 9471.86
+      },
+      {
+        "date": "2020-05-14T00:00:00",
+        "price": 99.38787169394492,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9471.86,
+        "equity": 9471.86
+      },
+      {
+        "date": "2020-05-15T00:00:00",
+        "price": 98.43117990219515,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9471.86,
+        "equity": 9471.86
+      },
+      {
+        "date": "2020-05-18T00:00:00",
+        "price": 98.855122089064,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9471.86,
+        "equity": 9471.86
+      },
+      {
+        "date": "2020-05-19T00:00:00",
+        "price": 97.99344361102617,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9471.86,
+        "equity": 9471.86
+      },
+      {
+        "date": "2020-05-20T00:00:00",
+        "price": 97.65286037065079,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9471.86,
+        "equity": 9471.86
+      },
+      {
+        "date": "2020-05-21T00:00:00",
+        "price": 98.9595550627353,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9471.86,
+        "equity": 9471.86
+      },
+      {
+        "date": "2020-05-22T00:00:00",
+        "price": 98.63721181951614,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9471.86,
+        "equity": 9471.86
+      },
+      {
+        "date": "2020-05-25T00:00:00",
+        "price": 99.39718048475999,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9471.86,
+        "equity": 9471.86
+      },
+      {
+        "date": "2020-05-26T00:00:00",
+        "price": 98.5030558067549,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9471.86,
+        "equity": 9471.86
+      },
+      {
+        "date": "2020-05-27T00:00:00",
+        "price": 98.33039595062496,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9471.86,
+        "equity": 9471.86
+      },
+      {
+        "date": "2020-05-28T00:00:00",
+        "price": 97.4298834300073,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9471.86,
+        "equity": 9471.86
+      },
+      {
+        "date": "2020-05-29T00:00:00",
+        "price": 97.12925762024221,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9471.86,
+        "equity": 9471.86
+      },
+      {
+        "date": "2020-06-01T00:00:00",
+        "price": 97.97827060879015,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9471.86,
+        "equity": 9471.86
+      },
+      {
+        "date": "2020-06-02T00:00:00",
+        "price": 96.32929916345907,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9471.86,
+        "equity": 9471.86
+      },
+      {
+        "date": "2020-06-03T00:00:00",
+        "price": 96.77771567459729,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9471.86,
+        "equity": 9471.86
+      },
+      {
+        "date": "2020-06-04T00:00:00",
+        "price": 97.03717124706546,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9471.86,
+        "equity": 9471.86
+      },
+      {
+        "date": "2020-06-05T00:00:00",
+        "price": 96.49127736633316,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9471.86,
+        "equity": 9471.86
+      },
+      {
+        "date": "2020-06-08T00:00:00",
+        "price": 95.13453386219717,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9471.86,
+        "equity": 9471.86
+      },
+      {
+        "date": "2020-06-09T00:00:00",
+        "price": 95.23174392492622,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9471.86,
+        "equity": 9471.86
+      },
+      {
+        "date": "2020-06-10T00:00:00",
+        "price": 94.75725431432677,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9471.86,
+        "equity": 9471.86
+      },
+      {
+        "date": "2020-06-11T00:00:00",
+        "price": 95.00648627317109,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9471.86,
+        "equity": 9471.86
+      },
+      {
+        "date": "2020-06-12T00:00:00",
+        "price": 95.05576194883362,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9471.86,
+        "equity": 9471.86
+      },
+      {
+        "date": "2020-06-15T00:00:00",
+        "price": 96.619586184352,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9471.86,
+        "equity": 9471.86
+      },
+      {
+        "date": "2020-06-16T00:00:00",
+        "price": 96.41751923650175,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9471.86,
+        "equity": 9471.86
+      },
+      {
+        "date": "2020-06-17T00:00:00",
+        "price": 95.46435626559575,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9471.86,
+        "equity": 9471.86
+      },
+      {
+        "date": "2020-06-18T00:00:00",
+        "price": 95.66434909847175,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9471.86,
+        "equity": 9471.86
+      },
+      {
+        "date": "2020-06-19T00:00:00",
+        "price": 95.90380599139323,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9471.86,
+        "equity": 9471.86
+      },
+      {
+        "date": "2020-06-22T00:00:00",
+        "price": 97.24538670947663,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9471.86,
+        "equity": 9471.86
+      },
+      {
+        "date": "2020-06-23T00:00:00",
+        "price": 98.09031700989296,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9471.86,
+        "equity": 9471.86
+      },
+      {
+        "date": "2020-06-24T00:00:00",
+        "price": 98.47053506080817,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9471.86,
+        "equity": 9471.86
+      },
+      {
+        "date": "2020-06-25T00:00:00",
+        "price": 99.95203249942806,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9462.4
+      },
+      {
+        "date": "2020-06-26T00:00:00",
+        "price": 98.80050986903666,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9344.03,
+        "equity": 9344.03
+      },
+      {
+        "date": "2020-06-29T00:00:00",
+        "price": 98.19990520467593,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9344.03,
+        "equity": 9344.03
+      },
+      {
+        "date": "2020-06-30T00:00:00",
+        "price": 97.32340360281762,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9344.03,
+        "equity": 9344.03
+      },
+      {
+        "date": "2020-07-01T00:00:00",
+        "price": 96.97385369043066,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9344.03,
+        "equity": 9344.03
+      },
+      {
+        "date": "2020-07-02T00:00:00",
+        "price": 95.67667430780891,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9344.03,
+        "equity": 9344.03
+      },
+      {
+        "date": "2020-07-03T00:00:00",
+        "price": 96.31518980465499,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9344.03,
+        "equity": 9344.03
+      },
+      {
+        "date": "2020-07-06T00:00:00",
+        "price": 96.13022797535731,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9344.03,
+        "equity": 9344.03
+      },
+      {
+        "date": "2020-07-07T00:00:00",
+        "price": 94.75510779742082,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9344.03,
+        "equity": 9344.03
+      },
+      {
+        "date": "2020-07-08T00:00:00",
+        "price": 93.82580828977338,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9344.03,
+        "equity": 9344.03
+      },
+      {
+        "date": "2020-07-09T00:00:00",
+        "price": 94.14866714869228,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9344.03,
+        "equity": 9344.03
+      },
+      {
+        "date": "2020-07-10T00:00:00",
+        "price": 94.96955475777513,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9344.03,
+        "equity": 9344.03
+      },
+      {
+        "date": "2020-07-13T00:00:00",
+        "price": 96.91396953171659,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9344.03,
+        "equity": 9344.03
+      },
+      {
+        "date": "2020-07-14T00:00:00",
+        "price": 99.80939304541883,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9334.69
+      },
+      {
+        "date": "2020-07-15T00:00:00",
+        "price": 100.25394248157,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9376.27
+      },
+      {
+        "date": "2020-07-16T00:00:00",
+        "price": 99.29656821768093,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9286.73
+      },
+      {
+        "date": "2020-07-17T00:00:00",
+        "price": 97.23109307393904,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9093.56
+      },
+      {
+        "date": "2020-07-20T00:00:00",
+        "price": 97.52099250077386,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9120.67
+      },
+      {
+        "date": "2020-07-21T00:00:00",
+        "price": 96.7604417910813,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9049.54
+      },
+      {
+        "date": "2020-07-22T00:00:00",
+        "price": 96.38828592901766,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9005.72,
+        "equity": 9005.72
+      },
+      {
+        "date": "2020-07-23T00:00:00",
+        "price": 95.82884263238242,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9005.72,
+        "equity": 9005.72
+      },
+      {
+        "date": "2020-07-24T00:00:00",
+        "price": 95.72273179960747,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9005.72,
+        "equity": 9005.72
+      },
+      {
+        "date": "2020-07-27T00:00:00",
+        "price": 96.7776040531708,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9005.72,
+        "equity": 9005.72
+      },
+      {
+        "date": "2020-07-28T00:00:00",
+        "price": 96.95879457947417,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9005.72,
+        "equity": 9005.72
+      },
+      {
+        "date": "2020-07-29T00:00:00",
+        "price": 96.8341519761641,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9005.72,
+        "equity": 9005.72
+      },
+      {
+        "date": "2020-07-30T00:00:00",
+        "price": 95.86521592966926,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9005.72,
+        "equity": 9005.72
+      },
+      {
+        "date": "2020-07-31T00:00:00",
+        "price": 94.30143196733344,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9005.72,
+        "equity": 9005.72
+      },
+      {
+        "date": "2020-08-03T00:00:00",
+        "price": 93.87210734094846,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9005.72,
+        "equity": 9005.72
+      },
+      {
+        "date": "2020-08-04T00:00:00",
+        "price": 93.84978481385428,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9005.72,
+        "equity": 9005.72
+      },
+      {
+        "date": "2020-08-05T00:00:00",
+        "price": 95.55239820192274,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9005.72,
+        "equity": 9005.72
+      },
+      {
+        "date": "2020-08-06T00:00:00",
+        "price": 95.70566714361854,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9005.72,
+        "equity": 9005.72
+      },
+      {
+        "date": "2020-08-07T00:00:00",
+        "price": 96.67984084379493,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9005.72,
+        "equity": 9005.72
+      },
+      {
+        "date": "2020-08-10T00:00:00",
+        "price": 96.22718957304498,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9005.72,
+        "equity": 9005.72
+      },
+      {
+        "date": "2020-08-11T00:00:00",
+        "price": 95.1222128579829,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9005.72,
+        "equity": 9005.72
+      },
+      {
+        "date": "2020-08-12T00:00:00",
+        "price": 94.23685511688018,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9005.72,
+        "equity": 9005.72
+      },
+      {
+        "date": "2020-08-13T00:00:00",
+        "price": 93.58396808782199,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9005.72,
+        "equity": 9005.72
+      },
+      {
+        "date": "2020-08-14T00:00:00",
+        "price": 95.62590776075776,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9005.72,
+        "equity": 9005.72
+      },
+      {
+        "date": "2020-08-17T00:00:00",
+        "price": 94.87212367236053,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9005.72,
+        "equity": 9005.72
+      },
+      {
+        "date": "2020-08-18T00:00:00",
+        "price": 95.6996661808768,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9005.72,
+        "equity": 9005.72
+      },
+      {
+        "date": "2020-08-19T00:00:00",
+        "price": 94.86791336527287,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9005.72,
+        "equity": 9005.72
+      },
+      {
+        "date": "2020-08-20T00:00:00",
+        "price": 95.7845375607653,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9005.72,
+        "equity": 9005.72
+      },
+      {
+        "date": "2020-08-21T00:00:00",
+        "price": 96.18282219623894,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9005.72,
+        "equity": 9005.72
+      },
+      {
+        "date": "2020-08-24T00:00:00",
+        "price": 96.06109538470685,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9005.72,
+        "equity": 9005.72
+      },
+      {
+        "date": "2020-08-25T00:00:00",
+        "price": 96.05075734053739,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9005.72,
+        "equity": 9005.72
+      },
+      {
+        "date": "2020-08-26T00:00:00",
+        "price": 95.45251484613377,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9005.72,
+        "equity": 9005.72
+      },
+      {
+        "date": "2020-08-27T00:00:00",
+        "price": 95.90802114404477,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9005.72,
+        "equity": 9005.72
+      },
+      {
+        "date": "2020-08-28T00:00:00",
+        "price": 95.50129277421476,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9005.72,
+        "equity": 9005.72
+      },
+      {
+        "date": "2020-08-31T00:00:00",
+        "price": 94.36627251777955,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9005.72,
+        "equity": 9005.72
+      },
+      {
+        "date": "2020-09-01T00:00:00",
+        "price": 93.19595793146358,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9005.72,
+        "equity": 9005.72
+      },
+      {
+        "date": "2020-09-02T00:00:00",
+        "price": 93.38495305804464,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9005.72,
+        "equity": 9005.72
+      },
+      {
+        "date": "2020-09-03T00:00:00",
+        "price": 94.8997567756363,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9005.72,
+        "equity": 9005.72
+      },
+      {
+        "date": "2020-09-04T00:00:00",
+        "price": 95.0802297422748,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9005.72,
+        "equity": 9005.72
+      },
+      {
+        "date": "2020-09-07T00:00:00",
+        "price": 94.9959895582298,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9005.72,
+        "equity": 9005.72
+      },
+      {
+        "date": "2020-09-08T00:00:00",
+        "price": 95.29648599820375,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 9005.72,
+        "equity": 9005.72
+      },
+      {
+        "date": "2020-09-09T00:00:00",
+        "price": 96.57819145025584,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 8996.72
+      },
+      {
+        "date": "2020-09-10T00:00:00",
+        "price": 96.81934112743592,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9019.19
+      },
+      {
+        "date": "2020-09-11T00:00:00",
+        "price": 96.45123145248623,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 8975.91,
+        "equity": 8975.91
+      },
+      {
+        "date": "2020-09-14T00:00:00",
+        "price": 97.55344621779918,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 8966.94
+      },
+      {
+        "date": "2020-09-15T00:00:00",
+        "price": 98.00200704741647,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9008.17
+      },
+      {
+        "date": "2020-09-16T00:00:00",
+        "price": 99.54855533553584,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9150.33
+      },
+      {
+        "date": "2020-09-17T00:00:00",
+        "price": 99.76105361650765,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9169.86
+      },
+      {
+        "date": "2020-09-18T00:00:00",
+        "price": 98.57652720944657,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9060.98
+      },
+      {
+        "date": "2020-09-21T00:00:00",
+        "price": 97.26620300715037,
+        "target_position": 0,
+        "actual_position": 0,
+        "cash": 8931.6,
+        "equity": 8931.6
+      },
+      {
+        "date": "2020-09-22T00:00:00",
+        "price": 98.91499647479914,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 8922.68
+      },
+      {
+        "date": "2020-09-23T00:00:00",
+        "price": 100.66493404138293,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9080.53
+      },
+      {
+        "date": "2020-09-24T00:00:00",
+        "price": 100.51453309113126,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9066.96
+      },
+      {
+        "date": "2020-09-25T00:00:00",
+        "price": 100.16015468253842,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9035.0
+      },
+      {
+        "date": "2020-09-28T00:00:00",
+        "price": 101.66518302411922,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9170.76
+      },
+      {
+        "date": "2020-09-29T00:00:00",
+        "price": 100.57607816687722,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9072.52
+      },
+      {
+        "date": "2020-09-30T00:00:00",
+        "price": 99.71011913125996,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 8994.4
+      },
+      {
+        "date": "2020-10-01T00:00:00",
+        "price": 100.38375943566022,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9055.17
+      },
+      {
+        "date": "2020-10-02T00:00:00",
+        "price": 100.01842153132027,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9022.21
+      },
+      {
+        "date": "2020-10-05T00:00:00",
+        "price": 100.04330734296767,
+        "target_position": 1,
+        "actual_position": 1,
+        "cash": 0.0,
+        "equity": 9024.46
+      }
+    ],
+    "ledger": [
+      {
+        "date": "2020-03-25T00:00:00",
+        "action": "LONG",
+        "price": 104.148,
+        "qty": 95.921304,
+        "notional": 9990.01,
+        "fee": 10.0,
+        "cash": 0.0,
+        "equity": 9990.01
+      },
+      {
+        "date": "2020-04-09T00:00:00",
+        "action": "LONG\u2192\ud604\uae08",
+        "price": 103.8311,
+        "qty": 0.0,
+        "notional": 0.0,
+        "fee": 9.9596,
+        "cash": 9949.66,
+        "equity": 9949.66
+      },
+      {
+        "date": "2020-04-13T00:00:00",
+        "action": "LONG",
+        "price": 103.4556,
+        "qty": 96.077102,
+        "notional": 9939.72,
+        "fee": 9.9497,
+        "cash": 0.0,
+        "equity": 9939.72
+      },
+      {
+        "date": "2020-04-28T00:00:00",
+        "action": "LONG\u2192\ud604\uae08",
+        "price": 102.4925,
+        "qty": 0.0,
+        "notional": 0.0,
+        "fee": 9.8472,
+        "cash": 9837.33,
+        "equity": 9837.33
+      },
+      {
+        "date": "2020-05-06T00:00:00",
+        "action": "LONG",
+        "price": 104.3569,
+        "qty": 94.17208,
+        "notional": 9827.5,
+        "fee": 9.8373,
+        "cash": 0.0,
+        "equity": 9827.5
+      },
+      {
+        "date": "2020-05-13T00:00:00",
+        "action": "LONG\u2192\ud604\uae08",
+        "price": 100.681,
+        "qty": 0.0,
+        "notional": 0.0,
+        "fee": 9.4813,
+        "cash": 9471.86,
+        "equity": 9471.86
+      },
+      {
+        "date": "2020-06-25T00:00:00",
+        "action": "LONG",
+        "price": 99.952,
+        "qty": 94.669364,
+        "notional": 9462.4,
+        "fee": 9.4719,
+        "cash": 0.0,
+        "equity": 9462.4
+      },
+      {
+        "date": "2020-06-26T00:00:00",
+        "action": "LONG\u2192\ud604\uae08",
+        "price": 98.8005,
+        "qty": 0.0,
+        "notional": 0.0,
+        "fee": 9.3534,
+        "cash": 9344.03,
+        "equity": 9344.03
+      },
+      {
+        "date": "2020-07-14T00:00:00",
+        "action": "LONG",
+        "price": 99.8094,
+        "qty": 93.525199,
+        "notional": 9334.69,
+        "fee": 9.344,
+        "cash": 0.0,
+        "equity": 9334.69
+      },
+      {
+        "date": "2020-07-22T00:00:00",
+        "action": "LONG\u2192\ud604\uae08",
+        "price": 96.3883,
+        "qty": 0.0,
+        "notional": 0.0,
+        "fee": 9.0147,
+        "cash": 9005.72,
+        "equity": 9005.72
+      },
+      {
+        "date": "2020-09-09T00:00:00",
+        "action": "LONG",
+        "price": 96.5782,
+        "qty": 93.1548,
+        "notional": 8996.72,
+        "fee": 9.0057,
+        "cash": 0.0,
+        "equity": 8996.72
+      },
+      {
+        "date": "2020-09-11T00:00:00",
+        "action": "LONG\u2192\ud604\uae08",
+        "price": 96.4512,
+        "qty": 0.0,
+        "notional": 0.0,
+        "fee": 8.9849,
+        "cash": 8975.91,
+        "equity": 8975.91
+      },
+      {
+        "date": "2020-09-14T00:00:00",
+        "action": "LONG",
+        "price": 97.5534,
+        "qty": 91.918263,
+        "notional": 8966.94,
+        "fee": 8.9759,
+        "cash": 0.0,
+        "equity": 8966.94
+      },
+      {
+        "date": "2020-09-21T00:00:00",
+        "action": "LONG\u2192\ud604\uae08",
+        "price": 97.2662,
+        "qty": 0.0,
+        "notional": 0.0,
+        "fee": 8.9405,
+        "cash": 8931.6,
+        "equity": 8931.6
+      },
+      {
+        "date": "2020-09-22T00:00:00",
+        "action": "LONG",
+        "price": 98.915,
+        "qty": 90.205505,
+        "notional": 8922.68,
+        "fee": 8.9316,
+        "cash": 0.0,
+        "equity": 8922.68
+      }
+    ],
+    "metrics": {
+      "initial_cash": 10000.0,
+      "final_equity": 9024.46,
+      "total_return_pct": -9.76,
+      "buy_hold_return_pct": -3.94,
+      "cagr_pct": -17.57,
+      "sharpe": -1.974,
+      "mdd_pct": -12.63,
+      "n_round_trips": 7,
+      "win_rate_pct": 0.0,
+      "avg_trade_pnl": -152.63,
+      "total_fees": -1068.4,
+      "years": 0.5
+    }
+  }
+}

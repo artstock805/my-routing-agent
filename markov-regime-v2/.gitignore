@@ -1,0 +1,12 @@
+# Build / tool artifacts
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+streamlit.log
+
+# The repo-root .gitignore ignores `.streamlit/`; re-include it here because
+# .streamlit/config.toml carries the SEC-001 fix (bind 127.0.0.1 only).
+!.streamlit/
