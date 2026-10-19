@@ -46,6 +46,20 @@ def test_app_run_button_populates_overview_without_error() -> None:
     assert not at.exception, f"app.py raised after RUN: {at.exception}"
 
 
+def test_n_step_one_renders_transition_tab_without_duplicate_id() -> None:
+    """With n=1 the n-step matrix equals P, so both TRANSITION heatmaps are
+    identical figures; without explicit keys Streamlit raises
+    StreamlitDuplicateElementId."""
+    at = AppTest.from_file(str(_APP_PATH), default_timeout=60)
+    at.run()
+    n_step_input = next(ni for ni in at.sidebar.number_input if ni.label.startswith("n-step"))
+    n_step_input.set_value(1)
+    at.button(key="run_button").click()
+    at.run()
+
+    assert not at.exception, f"app.py raised with n_step=1: {at.exception}"
+
+
 def test_price_source_env_var_is_documented_in_module(monkeypatch: pytest.MonkeyPatch) -> None:
     assert os.environ["MARKOV_PRICE_SOURCE"] == "fake"
 

@@ -107,11 +107,17 @@ def box(key: str, title: str, color: str) -> Any:
     return container
 
 
-def plot(fig: Any) -> None:
-    """Render a Plotly figure with the terminal's chrome-free chart config."""
+def plot(fig: Any, key: str | None = None) -> None:
+    """Render a Plotly figure with the terminal's chrome-free chart config.
+
+    Pass ``key`` whenever the same tab can render two identical figures
+    (e.g. TRANSITION's 1-step and n-step heatmaps when n=1); otherwise
+    Streamlit derives the same auto ID for both and raises
+    ``StreamlitDuplicateElementId``.
+    """
     import streamlit as st
 
-    st.plotly_chart(fig, width="stretch", config={"displayModeBar": False})
+    st.plotly_chart(fig, width="stretch", config={"displayModeBar": False}, key=key)
 
 
 def top_bar_html(ticker: str, initial_cash: float, now_str: str) -> str:

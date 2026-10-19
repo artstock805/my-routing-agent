@@ -25,11 +25,12 @@ def render(analysis: RegimeAnalysis, cfg: AnalysisConfig) -> None:
 
     col1, col2, col3 = st.columns([1, 1, 1.15])
     with col1, box("p1", "1-STEP TRANSITION MATRIX", theme.ORANGE):
-        plot(charts.transition_heatmap_figure(analysis.P))
+        plot(charts.transition_heatmap_figure(analysis.P), key="transition_p1")
     with col2, box("pn", f"{cfg.n_step}-STEP TRANSITION MATRIX", theme.PURPLE):
-        plot(charts.transition_heatmap_figure(p_n))
+        # n=1 makes p_n == P: an identical figure, so it needs its own key.
+        plot(charts.transition_heatmap_figure(p_n), key="transition_pn")
     with col3, box("flow", "REGIME FLOW", theme.MAGENTA):
-        plot(charts.regime_flow_figure(analysis.P))
+        plot(charts.regime_flow_figure(analysis.P), key="transition_flow")
 
     _render_stationary_and_persistence(analysis)
 
@@ -37,7 +38,7 @@ def render(analysis: RegimeAnalysis, cfg: AnalysisConfig) -> None:
 def _render_stationary_and_persistence(analysis: RegimeAnalysis) -> None:
     left, right = st.columns([1.3, 1])
     with left, box("pi", "STATIONARY DISTRIBUTION  (장기 레짐 비율)", theme.BLUE):
-        plot(charts.stationary_bar_figure(analysis.pi))
+        plot(charts.stationary_bar_figure(analysis.pi), key="transition_pi")
     with right:
         show(panel("PERSISTENCE (DIAGONAL)", theme.ORANGE, _persistence_rows(analysis.P)))
 
