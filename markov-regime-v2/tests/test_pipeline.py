@@ -94,3 +94,20 @@ def test_buy_eq_starts_at_initial_cash(gbm_ohlc: pd.DataFrame) -> None:
     result = pipeline.run_analysis(gbm_ohlc, cfg)
 
     assert result.buy_eq.iloc[0] == pytest.approx(cfg.portfolio.initial_cash)
+
+
+def test_run_analysis_includes_direction_forecast(gbm_ohlc: pd.DataFrame) -> None:
+    cfg = AnalysisConfig(
+        ticker="FAKE",
+        years=5,
+        n_step=3,
+        regime=RegimeConfig(window=10, threshold=0.01),
+        strategy=StrategyConfig(min_train=50, allow_short=False, min_signal=0.0),
+    )
+
+    result = pipeline.run_analysis(gbm_ohlc, cfg)
+
+    assert result is not None and result.forecast is not None
+    assert [h.horizon for h in result.forecast.horizons] == list(cfg.forecast.horizons)
+    assert result.forecast.state == int(result.labels.iloc[-1])
+    assert result.forecast.as_of == result.close.index[-1]

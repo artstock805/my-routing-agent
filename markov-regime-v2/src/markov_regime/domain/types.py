@@ -72,6 +72,54 @@ class ScreenRow:
     current_regime: int | None = None
 
 
+#: Probability triples below are ordered (down, flat, up) -- the same 0/1/2
+#: order as the Bear/Sideways/Bull regime labels.
+Triple = tuple[float, float, float]
+
+
+@dataclass(frozen=True)
+class HorizonForecast:
+    """Odds that the price ends down / flat / up ``horizon`` days after the
+    last bar, given today's regime (see domain/forecast.py)."""
+
+    horizon: int
+    band: float
+    state: int
+    probs: Triple
+    base: Triple
+    n: int
+    n_total: int
+    ci: tuple[tuple[float, float], ...]
+    low_sample: bool
+
+
+@dataclass(frozen=True)
+class TrackRecord:
+    """Walk-forward accuracy of one horizon's forecast vs the base rate."""
+
+    horizon: int
+    n_evaluated: int
+    hit_rate: float
+    base_hit_rate: float
+    brier: float
+    base_brier: float
+    skill: float
+    calibration: pd.DataFrame
+
+
+@dataclass(frozen=True)
+class ForecastResult:
+    """Everything the FORECAST tab shows for one analysis run."""
+
+    as_of: pd.Timestamp
+    last_close: float
+    state: int
+    days_in_state: int
+    horizons: tuple[HorizonForecast, ...]
+    track: tuple[TrackRecord, ...]
+    fan: pd.DataFrame
+
+
 @dataclass(frozen=True)
 class RegimeAnalysis:
     """Full result of one end-to-end analysis run (see docs/architecture.md section 4).
@@ -91,3 +139,4 @@ class RegimeAnalysis:
     sim: SimResult
     buy_eq: pd.Series
     variants: dict[str, SimResult]
+    forecast: ForecastResult | None = None

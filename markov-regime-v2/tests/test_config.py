@@ -124,3 +124,31 @@ def test_strategy_config_rejects_invalid_values() -> None:
 def test_n_step_must_be_positive() -> None:
     with pytest.raises(ValueError, match="n_step"):
         AnalysisConfig(ticker="AAPL", years=5, n_step=0)
+
+
+def test_forecast_config_defaults_match_design() -> None:
+    from markov_regime.domain.config import ForecastConfig
+
+    cfg = ForecastConfig()
+
+    assert cfg.horizons == (1, 5, 20)
+    assert cfg.flat_band_1d == pytest.approx(0.005)
+    assert AnalysisConfig(ticker="SPY", years=5, n_step=1).forecast == cfg
+
+
+@pytest.mark.parametrize(
+    "kwargs",
+    [
+        {"horizons": ()},
+        {"horizons": (0, 5)},
+        {"horizons": (5, 1)},
+        {"horizons": (1, 1)},
+        {"flat_band_1d": 0.0},
+        {"flat_band_1d": 0.6},
+    ],
+)
+def test_forecast_config_rejects_invalid_values(kwargs: dict) -> None:
+    from markov_regime.domain.config import ForecastConfig
+
+    with pytest.raises(ValueError):
+        ForecastConfig(**kwargs)

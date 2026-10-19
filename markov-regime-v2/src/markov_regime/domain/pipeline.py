@@ -18,7 +18,7 @@ from __future__ import annotations
 
 import pandas as pd
 
-from markov_regime.domain import regime, signal
+from markov_regime.domain import forecast, regime, signal
 from markov_regime.domain import variants as variants_module
 from markov_regime.domain.config import AnalysisConfig
 from markov_regime.domain.portfolio import simulate
@@ -71,6 +71,7 @@ def run_analysis(ohlc: pd.DataFrame, cfg: AnalysisConfig) -> RegimeAnalysis | No
         sim=sim,
         buy_eq=buy_eq,
         variants=variant_results,
+        forecast=forecast.build_forecast(close, labels, cfg.forecast, cfg.strategy.min_train),
     )
 
 

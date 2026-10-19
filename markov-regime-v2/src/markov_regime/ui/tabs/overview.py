@@ -133,7 +133,7 @@ def _render_right_column(analysis: RegimeAnalysis, cur: int, wf_last, p_n) -> No
     nxt = analysis.P[cur]
     show(
         panel(
-            "NEXT-DAY FORECAST",
+            "NEXT-DAY REGIME",
             theme.ORANGE,
             [
                 ("P -> Bull", f"{nxt[2] * 100:.1f}%", theme.GREEN),

@@ -24,6 +24,7 @@ _TICKER_PATTERN = re.compile(r"^[A-Z0-9.\-^=]{1,15}$")
 
 _MIN_YEARS = 1
 _MAX_YEARS = 20
+_MAX_FLAT_BAND_1D = 0.5
 
 
 def is_valid_ticker(symbol: str) -> bool:
@@ -75,6 +76,30 @@ class PortfolioConfig:
 
 
 @dataclass(frozen=True)
+class ForecastConfig:
+    """Direction-forecast parameters (see domain/forecast.py).
+
+    ``flat_band_1d`` is the +/- move that still counts as "flat" over one
+    day; over ``h`` days the band widens to ``flat_band_1d * sqrt(h)``.
+    """
+
+    horizons: tuple[int, ...] = (1, 5, 20)
+    flat_band_1d: float = 0.005
+
+    def __post_init__(self) -> None:
+        if not self.horizons:
+            raise ValueError("horizons must not be empty")
+        if any(h < 1 for h in self.horizons):
+            raise ValueError(f"horizons must all be >= 1, got {self.horizons}")
+        if list(self.horizons) != sorted(set(self.horizons)):
+            raise ValueError(f"horizons must be strictly increasing, got {self.horizons}")
+        if not (0 < self.flat_band_1d <= _MAX_FLAT_BAND_1D):
+            raise ValueError(
+                f"flat_band_1d must be within (0, {_MAX_FLAT_BAND_1D}], got {self.flat_band_1d}"
+            )
+
+
+@dataclass(frozen=True)
 class AnalysisConfig:
     """Top-level, validated configuration for one end-to-end analysis run."""
 
@@ -84,6 +109,7 @@ class AnalysisConfig:
     regime: RegimeConfig = field(default_factory=RegimeConfig)
     strategy: StrategyConfig = field(default_factory=StrategyConfig)
     portfolio: PortfolioConfig = field(default_factory=PortfolioConfig)
+    forecast: ForecastConfig = field(default_factory=ForecastConfig)
 
     def __post_init__(self) -> None:
         if not _TICKER_PATTERN.match(self.ticker):

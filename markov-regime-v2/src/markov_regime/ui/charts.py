@@ -307,3 +307,69 @@ def hmm_scatter_figure(
         )
     theme.style_fig(fig, height=420, legend=True)
     return fig
+
+
+def _future_dates(as_of: pd.Timestamp, days: int) -> list[pd.Timestamp]:
+    """``as_of`` followed by the next ``days`` business days (the fan starts
+    at today's close, so its first point sits on the last historical bar)."""
+    return [as_of, *pd.bdate_range(as_of + pd.Timedelta(days=1), periods=days)]
+
+
+def forecast_fan_figure(history: pd.Series, fan: pd.DataFrame, last_close: float) -> go.Figure:
+    """Recent closes plus the forward price range: shaded 10-90% and 25-75%
+    bands and the median for today's regime, and the base-rate 10/90% lines
+    dotted for comparison. ``fan`` rows are days ahead (1..N), values are
+    forward returns."""
+    x = _future_dates(history.index[-1], len(fan))
+
+    def path(col: str) -> list[float]:
+        return [last_close, *(last_close * (1 + fan[col].to_numpy()))]
+
+    fig = go.Figure()
+    fig.add_trace(
+        go.Scatter(x=history.index, y=history, name="종가", line=dict(color=theme.TEXT, width=1.5))
+    )
+    for lo, hi, name, alpha in (("q10", "q90", "10~90%", 0.15), ("q25", "q75", "25~75%", 0.3)):
+        fig.add_trace(go.Scatter(x=x, y=path(hi), line=dict(width=0), showlegend=False))
+        fig.add_trace(
+            go.Scatter(
+                x=x, y=path(lo), name=name, fill="tonexty", line=dict(width=0),
+                fillcolor=f"rgba(34,211,238,{alpha})",
+            )
+        )
+    fig.add_trace(
+        go.Scatter(x=x, y=path("q50"), name="중앙값", line=dict(color=theme.CYAN, dash="dash"))
+    )
+    for col, name in (("base_q10", "평소 10%"), ("base_q90", "평소 90%")):
+        fig.add_trace(
+            go.Scatter(x=x, y=path(col), name=name, line=dict(color=theme.DIM, dash="dot", width=1))
+        )
+    theme.style_fig(fig, height=360, legend=True)
+    fig.update_layout(hovermode="x unified")
+    return fig
+
+
+def calibration_figure(track: Sequence) -> go.Figure:
+    """Predicted "up" probability vs how often the price actually went up,
+    one line per horizon, against the perfect-calibration diagonal."""
+    colors = (theme.ORANGE, theme.PURPLE, theme.CYAN, theme.YELLOW)
+    fig = go.Figure(
+        go.Scatter(
+            x=[0, 1], y=[0, 1], name="완벽한 예보", mode="lines",
+            line=dict(color=theme.DIM, dash="dot", width=1),
+        )
+    )
+    for i, record in enumerate(track):
+        cal = record.calibration.dropna(subset=["actual"])
+        fig.add_trace(
+            go.Scatter(
+                x=cal["predicted"], y=cal["actual"], name=f"{record.horizon}일",
+                mode="lines+markers", line=dict(color=colors[i % len(colors)]),
+                customdata=cal["n"],
+                hovertemplate="예보 %{x:.0%} → 실제 %{y:.0%} (%{customdata}일)",
+            )
+        )
+    theme.style_fig(fig, height=300, legend=True)
+    fig.update_xaxes(range=[0, 1], tickformat=".0%", title_text="예보한 오름 확률")
+    fig.update_yaxes(range=[0, 1], tickformat=".0%", side="left", title_text="실제 오름 비율")
+    return fig
