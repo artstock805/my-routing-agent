@@ -109,6 +109,25 @@ def test_track_record_matches_hand_computation() -> None:
     assert record.skill == pytest.approx(1 - brier / base_brier)
 
 
+def test_track_record_scores_days_in_todays_regime_separately() -> None:
+    record = forecast.track_record(_LABELS, _BUCKETS, horizon=1, min_train=0)
+
+    # today's regime is Bear (0); evaluated Bear days: t=1 and t=4
+    assert record.regime_state == 0
+    assert record.regime_n == 2
+    assert record.regime_hit_rate == pytest.approx(0.0)
+    assert record.regime_base_hit_rate == pytest.approx(0.5)  # t=4 base picked up
+    brier, base_brier = (2 + 0.5) / 2, (2 + 3 / 8) / 2
+    assert record.regime_skill == pytest.approx(1 - brier / base_brier)
+
+
+def test_track_record_regime_scores_are_nan_without_regime_days() -> None:
+    record = forecast.track_record(_LABELS, _BUCKETS, horizon=1, min_train=100)
+
+    assert record.regime_n == 0
+    assert math.isnan(record.regime_skill)
+
+
 def test_track_record_starts_after_min_train() -> None:
     record = forecast.track_record(_LABELS, _BUCKETS, horizon=1, min_train=4)
 

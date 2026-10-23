@@ -12,6 +12,7 @@ section 6, "frozen dataclass 결과" trade-off row).
 
 from __future__ import annotations
 
+import math
 from dataclasses import dataclass
 
 import numpy as np
@@ -105,6 +106,13 @@ class TrackRecord:
     base_brier: float
     skill: float
     calibration: pd.DataFrame
+    #: The same scores restricted to past days in today's regime -- the
+    #: forecast can be much sharper there than on average (e.g. Bear days).
+    regime_state: int = -1
+    regime_n: int = 0
+    regime_hit_rate: float = math.nan
+    regime_base_hit_rate: float = math.nan
+    regime_skill: float = math.nan
 
 
 @dataclass(frozen=True)

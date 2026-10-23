@@ -16,7 +16,7 @@ import pandas as pd
 import streamlit as st
 
 from markov_regime.domain.config import AnalysisConfig
-from markov_regime.domain.forecast import DOWN, FLAT, UP
+from markov_regime.domain.forecast import DOWN, FLAT, MIN_SAMPLES, UP
 from markov_regime.domain.types import ForecastResult, HorizonForecast, RegimeAnalysis, TrackRecord
 from markov_regime.ui import charts, theme
 from markov_regime.ui.components import box, esc, plot, show
@@ -88,8 +88,27 @@ def _track_line_html(tr: TrackRecord) -> str:
         return f'<div style="color:{theme.DIM};font-size:.75rem">적중 기록 없음</div>'
     return (
         f'<div style="color:{theme.DIM};font-size:.75rem;margin-top:.3rem">'
-        f"과거 적중 {_pct(tr.hit_rate)} · 평소로 찍으면 {_pct(tr.base_hit_rate)}"
+        f"전체 기간: 적중 {_pct(tr.hit_rate)} · 평소로 찍으면 {_pct(tr.base_hit_rate)}"
         f" · 개선도 {esc(_signed(tr.skill * 100, '%'))}</div>"
+        f"{_regime_track_line_html(tr)}"
+    )
+
+
+def _regime_track_line_html(tr: TrackRecord) -> str:
+    """The same scores over past days in today's regime only."""
+    if tr.regime_n == 0 or math.isnan(tr.regime_skill):
+        return ""
+    few = tr.regime_n < MIN_SAMPLES
+    skill_color = theme.GREEN if tr.regime_skill > 0 else theme.RED
+    color = theme.DIM if few else skill_color
+    note = " · 표본 적음" if few else ""
+    regime = _REGIME_KO.get(tr.regime_state, "현재 국면")
+    return (
+        f'<div style="color:{theme.DIM};font-size:.75rem">'
+        f"{esc(regime)}일 때만: 적중 {_pct(tr.regime_hit_rate)} · 평소로 찍으면 "
+        f"{_pct(tr.regime_base_hit_rate)} · 개선도 "
+        f'<b style="color:{color}">{esc(_signed(tr.regime_skill * 100, "%"))}</b>'
+        f" ({tr.regime_n:,}일{note})</div>"
     )
 
 
@@ -132,6 +151,10 @@ def track_table(track: Sequence[TrackRecord]) -> pd.DataFrame:
                 "적중률": _pct(tr.hit_rate),
                 "기준 적중률": _pct(tr.base_hit_rate),
                 "개선도": "—" if math.isnan(tr.skill) else _signed(tr.skill * 100, "%"),
+                "현재 국면 일수": tr.regime_n,
+                "현재 국면 개선도": "—"
+                if math.isnan(tr.regime_skill)
+                else _signed(tr.regime_skill * 100, "%"),
             }
             for tr in track
         ]

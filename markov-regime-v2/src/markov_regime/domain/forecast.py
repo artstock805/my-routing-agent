@@ -133,41 +133,65 @@ def horizon_forecast(
     )
 
 
+def _scores(pred: np.ndarray, ref: np.ndarray, actual: np.ndarray) -> dict[str, float]:
+    """Hit rates and Brier scores of ``pred`` vs the base-rate ``ref``."""
+    if len(actual) == 0:
+        return dict.fromkeys(("hit", "base_hit", "brier", "base_brier", "skill"), math.nan)
+    truth = np.eye(_N_BUCKETS)[actual]
+    brier = float(np.mean(np.sum((pred - truth) ** 2, axis=1)))
+    base_brier = float(np.mean(np.sum((ref - truth) ** 2, axis=1)))
+    return {
+        "hit": float(np.mean(pred.argmax(axis=1) == actual)),
+        "base_hit": float(np.mean(ref.argmax(axis=1) == actual)),
+        "brier": brier,
+        "base_brier": base_brier,
+        "skill": 1 - brier / base_brier if base_brier > 0 else math.nan,
+    }
+
+
 def track_record(
     labels: pd.Series, buckets: pd.Series, horizon: int, min_train: int
 ) -> TrackRecord:
     """Walk-forward accuracy: every day from ``min_train`` days after the
-    first label whose outcome is known, scored against the base rate."""
+    first label whose outcome is known, scored against the base rate --
+    over all those days, and again over only the days in today's regime."""
     cond, base, n_cond = point_in_time_probabilities(labels, buckets, horizon)
     lab = labels.to_numpy(dtype=float)
     buck = buckets.to_numpy(dtype=float)
     labelled = np.flatnonzero(~np.isnan(lab))
     start = labelled[0] + min_train if len(labelled) else len(lab)
+    state = int(lab[-1]) if len(lab) and not np.isnan(lab[-1]) else -1
 
     eligible = (~np.isnan(lab)) & (~np.isnan(buck)) & (n_cond > 0) & ~np.isnan(base[:, 0])
     eligible[:start] = False
     if not eligible.any():
-        return _empty_track_record(horizon)
+        return _empty_track_record(horizon, state)
 
     pred, ref = cond[eligible], base[eligible]
     actual = buck[eligible].astype(int)
-    truth = np.eye(_N_BUCKETS)[actual]
-    brier = float(np.mean(np.sum((pred - truth) ** 2, axis=1)))
-    base_brier = float(np.mean(np.sum((ref - truth) ** 2, axis=1)))
+    overall = _scores(pred, ref, actual)
+    in_regime = lab[eligible] == state
+    regime = _scores(pred[in_regime], ref[in_regime], actual[in_regime])
     return TrackRecord(
         horizon=horizon,
         n_evaluated=int(eligible.sum()),
-        hit_rate=float(np.mean(pred.argmax(axis=1) == actual)),
-        base_hit_rate=float(np.mean(ref.argmax(axis=1) == actual)),
-        brier=brier,
-        base_brier=base_brier,
-        skill=1 - brier / base_brier if base_brier > 0 else math.nan,
+        hit_rate=overall["hit"],
+        base_hit_rate=overall["base_hit"],
+        brier=overall["brier"],
+        base_brier=overall["base_brier"],
+        skill=overall["skill"],
         calibration=_calibration_table(pred[:, UP], actual == UP),
+        regime_state=state,
+        regime_n=int(in_regime.sum()),
+        regime_hit_rate=regime["hit"],
+        regime_base_hit_rate=regime["base_hit"],
+        regime_skill=regime["skill"],
     )
 
 
-def _empty_track_record(horizon: int) -> TrackRecord:
+def _empty_track_record(horizon: int, state: int) -> TrackRecord:
     return TrackRecord(
+        regime_state=state,
         horizon=horizon,
         n_evaluated=0,
         hit_rate=math.nan,

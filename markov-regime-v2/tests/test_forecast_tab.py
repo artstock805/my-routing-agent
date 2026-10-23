@@ -55,6 +55,11 @@ def _track(**overrides) -> TrackRecord:
         base_brier=0.62,
         skill=0.032,
         calibration=_calibration(),
+        regime_state=0,
+        regime_n=439,
+        regime_hit_rate=0.44,
+        regime_base_hit_rate=0.29,
+        regime_skill=0.187,
     )
     return TrackRecord(**{**fields, **overrides})
 
@@ -88,6 +93,21 @@ def test_card_shows_each_bucket_with_percent_and_delta_vs_base() -> None:
     assert "440" in html
 
 
+def test_card_shows_skill_within_todays_regime() -> None:
+    html = forecast_tab.forecast_card_html(_horizon(), _track())
+
+    assert "하락장일 때만" in html
+    assert "+18.7%" in html
+    assert "439" in html
+
+
+def test_card_dims_regime_skill_when_few_regime_days() -> None:
+    html = forecast_tab.forecast_card_html(_horizon(), _track(regime_n=12))
+
+    assert "하락장일 때만" in html
+    assert "표본 적음" in html
+
+
 def test_card_flags_low_sample_and_no_skill() -> None:
     html = forecast_tab.forecast_card_html(_horizon(n=12, low_sample=True), _track(skill=-0.05))
 
@@ -111,6 +131,8 @@ def test_track_table_has_one_row_per_horizon_in_percent() -> None:
     assert list(table["기간"]) == ["내일 (1일)", "1주 (5일)"]
     assert table.loc[1, "적중률"] == "40.0%"
     assert table.loc[0, "개선도"] == "+3.2%"
+    assert table.loc[0, "현재 국면 개선도"] == "+18.7%"
+    assert table.loc[0, "현재 국면 일수"] == 439
 
 
 def test_forecast_fan_figure_extends_twenty_days_past_last_close() -> None:
