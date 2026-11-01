@@ -156,3 +156,25 @@ def test_calibration_figure_has_diagonal_plus_one_trace_per_horizon() -> None:
     fig = charts.calibration_figure(track)
 
     assert len(fig.data) == 1 + len(track)
+
+
+# --- paper-ledger record box -------------------------------------------------
+
+
+def _result_for_record():
+    from test_ledger import _forecast
+
+    return _forecast()
+
+
+def test_follow_text_lists_one_and_five_day_decisions() -> None:
+    text = forecast_tab.follow_text(_result_for_record())
+
+    assert text == "예보 따라하기: 1일 매수 · 5일 매도"
+
+
+def test_record_header_shows_ticker_close_and_regime() -> None:
+    html = forecast_tab.record_header_html(_result_for_record(), "SPY")
+
+    assert "SPY" in html and "2026-01-02" in html and "$123.45" in html
+    assert "상승장" in html and "4일째" in html

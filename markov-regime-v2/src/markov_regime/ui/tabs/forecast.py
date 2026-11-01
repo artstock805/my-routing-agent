@@ -17,8 +17,9 @@ import streamlit as st
 
 from markov_regime.domain.config import AnalysisConfig
 from markov_regime.domain.forecast import DOWN, FLAT, MIN_SAMPLES, UP
+from markov_regime.domain.ledger import follow_action
 from markov_regime.domain.types import ForecastResult, HorizonForecast, RegimeAnalysis, TrackRecord
-from markov_regime.ui import charts, theme
+from markov_regime.ui import charts, ledger_actions, theme
 from markov_regime.ui.components import box, esc, plot, show
 
 _HORIZON_NAMES = {1: "내일 (1일)", 5: "1주 (5일)", 20: "1개월 (20일)"}
@@ -172,6 +173,50 @@ def _header_html(result: ForecastResult, ticker: str) -> str:
     )
 
 
+#: Horizons whose forecast-following decision is shown next to the record buttons.
+_FOLLOW_HORIZONS = (1, 5)
+_RECORD_ACTIONS = (("buy", "매수 기록"), ("sell", "매도 기록"), ("hold", "관망 기록"))
+
+
+def follow_text(result: ForecastResult) -> str:
+    """What following the forecast would mean today, for 1 and 5 days."""
+    parts = [
+        f"{hf.horizon}일 {ledger_actions.ACTION_KO[follow_action(hf.probs)]}"
+        for hf in result.horizons
+        if hf.horizon in _FOLLOW_HORIZONS
+    ]
+    return "예보 따라하기: " + " · ".join(parts)
+
+
+def record_header_html(result: ForecastResult, ticker: str) -> str:
+    regime = _REGIME_KO.get(result.state, "—")
+    return (
+        f'<div style="color:{theme.DIM};font-size:.8rem;margin-bottom:.3rem">'
+        f"기준: {esc(ticker)} · {result.as_of:%Y-%m-%d} 종가 ${result.last_close:,.2f} · "
+        f"{esc(regime)} ({result.days_in_state}일째)</div>"
+    )
+
+
+def _render_record_box(result: ForecastResult, cfg: AnalysisConfig) -> None:
+    with box("fc_record", "오늘 판단 기록", theme.GREEN):
+        flash = ledger_actions.pop_flash(st.session_state)
+        if flash is not None:
+            (st.success if flash[0] == "success" else st.warning)(flash[1])
+        show(record_header_html(result, cfg.ticker))
+        st.text_input("메모 (선택)", key=ledger_actions.NOTE_KEY, max_chars=200)
+        cols = st.columns([1, 1, 1, 2.4], vertical_alignment="center")
+        for col, (action, label) in zip(cols, _RECORD_ACTIONS, strict=False):
+            col.button(
+                label, key=f"ledger_record_{action}", width="stretch",
+                on_click=ledger_actions.record_decision,
+                args=(
+                    st.session_state, ledger_actions.get_store(), cfg.ticker, result, action,
+                    cfg.portfolio.fee_bps, cfg.forecast.flat_band_1d,
+                ),
+            )
+        cols[3].caption(follow_text(result))
+
+
 def render(analysis: RegimeAnalysis, cfg: AnalysisConfig) -> None:
     result = analysis.forecast
     if result is None:
@@ -196,4 +241,5 @@ def render(analysis: RegimeAnalysis, cfg: AnalysisConfig) -> None:
     with right, box("fc_cal", "보정: 예보한 오름 확률 vs 실제", theme.PURPLE):
         plot(charts.calibration_figure(result.track), key="forecast_calibration")
 
+    _render_record_box(result, cfg)
     st.caption(_DISCLAIMER)
