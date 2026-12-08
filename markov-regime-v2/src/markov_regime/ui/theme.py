@@ -35,6 +35,8 @@ GLOBAL_CSS = f"""
 <style>
 @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap');
 html, body, .stApp, .stApp * {{ font-family: {MONO} !important; }}
+/* keep Streamlit's icon ligatures ("info", "expand_more") rendering as icons */
+.stApp [data-testid="stIconMaterial"] {{ font-family: 'Material Symbols Rounded' !important; }}
 .stApp {{ background: {BG}; }}
 [data-testid="stHeader"] {{ background: {BG}; height: 2.2rem; }}
 [data-testid="stDecoration"] {{ display: none; }}

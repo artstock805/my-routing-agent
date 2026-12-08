@@ -25,6 +25,7 @@ from dataclasses import dataclass
 
 from markov_regime.domain.config import (
     AnalysisConfig,
+    ForecastConfig,
     PortfolioConfig,
     RegimeConfig,
     StrategyConfig,
@@ -61,6 +62,7 @@ class SidebarInputs:
     n_step: int
     allow_short: bool
     min_signal: float
+    flat_band_1d: float = ForecastConfig().flat_band_1d
 
 
 def build_config(inputs: SidebarInputs) -> AnalysisConfig:
@@ -82,6 +84,7 @@ def build_config(inputs: SidebarInputs) -> AnalysisConfig:
                 min_signal=inputs.min_signal,
             ),
             portfolio=PortfolioConfig(initial_cash=inputs.initial_cash, fee_bps=inputs.fee_bps),
+            forecast=ForecastConfig(flat_band_1d=inputs.flat_band_1d),
         )
     except ValueError as exc:
         logger.warning("build_config: rejected sidebar input for ticker=%r: %s", ticker, exc)
@@ -105,6 +108,16 @@ def select_screened_symbol(session_state: MutableMapping) -> None:
     """Copy the SCREENER tab's selected symbol into the main ticker box and
     request a run (mirrors v1's ``_analyse_screened`` callback)."""
     session_state["ticker_input"] = session_state["screen_sel"]
+    session_state["_run"] = True
+
+
+def select_universe_symbol(session_state: MutableMapping) -> None:
+    """Command-row universe picker callback: copy the picked symbol into the
+    ticker box and request a run. A cleared pick (``None``) is a no-op."""
+    picked = session_state.get("universe_pick")
+    if not picked:
+        return
+    session_state["ticker_input"] = picked
     session_state["_run"] = True
 
 

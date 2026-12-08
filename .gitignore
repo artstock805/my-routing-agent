@@ -4,3 +4,5 @@ __pycache__/
 .venv/
 data/results.json
 .streamlit/
+# 별도 저장소로 분리됨 → github.com/artstock805/my-research-agent
+my-research-agent/

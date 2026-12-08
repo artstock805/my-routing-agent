@@ -17,6 +17,7 @@ from markov_regime.ui.state import (
     init_session_state,
     request_run,
     select_screened_symbol,
+    select_universe_symbol,
     should_run,
 )
 
@@ -36,6 +37,16 @@ def _inputs(**overrides) -> SidebarInputs:
     )
     base.update(overrides)
     return SidebarInputs(**base)
+
+
+def test_build_config_passes_flat_band_into_forecast_config() -> None:
+    cfg = build_config(_inputs(flat_band_1d=0.012))
+    assert cfg.forecast.flat_band_1d == pytest.approx(0.012)
+
+
+def test_build_config_wraps_invalid_flat_band_as_config_validation_error() -> None:
+    with pytest.raises(ConfigValidationError):
+        build_config(_inputs(flat_band_1d=0.0))
 
 
 def test_build_config_uppercases_and_strips_ticker() -> None:
@@ -79,6 +90,20 @@ def test_select_screened_symbol_copies_selection_and_requests_run() -> None:
     select_screened_symbol(session)
     assert session["ticker_input"] == "AAPL"
     assert session["_run"] is True
+
+
+def test_select_universe_symbol_copies_pick_and_requests_run() -> None:
+    session = {"universe_pick": "NVDA"}
+    select_universe_symbol(session)
+    assert session["ticker_input"] == "NVDA"
+    assert session["_run"] is True
+
+
+def test_select_universe_symbol_ignores_cleared_pick() -> None:
+    session = {"universe_pick": None, "ticker_input": "SPY"}
+    select_universe_symbol(session)
+    assert session["ticker_input"] == "SPY"
+    assert "_run" not in session
 
 
 def test_should_run_true_on_first_load_with_no_active_config() -> None:

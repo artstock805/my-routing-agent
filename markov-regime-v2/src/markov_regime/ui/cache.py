@@ -21,7 +21,9 @@ import os
 import pandas as pd
 import streamlit as st
 
+from markov_regime.data import universe
 from markov_regime.data.fake_source import FakePriceSource
+from markov_regime.data.universe import Listing, Universe
 from markov_regime.data.yfinance_source import YFinanceSource
 from markov_regime.domain.config import AnalysisConfig
 from markov_regime.domain.pipeline import run_analysis
@@ -34,6 +36,8 @@ PRICE_SOURCE_ENV_VAR = "MARKOV_PRICE_SOURCE"
 
 _FETCH_TTL_SECONDS = 1800
 _ANALYSE_TTL_SECONDS = 3600
+_UNIVERSE_TTL_SECONDS = 86_400
+_SEARCH_TTL_SECONDS = 3600
 
 
 def get_price_source() -> PriceSource:
@@ -55,3 +59,24 @@ def fetch_ohlc(source: PriceSource, symbol: str, years: int) -> pd.DataFrame:
 def analyse(ohlc: pd.DataFrame, cfg: AnalysisConfig) -> RegimeAnalysis | None:
     """Cached wrapper over the domain layer's single use-case entry point."""
     return run_analysis(ohlc, cfg)
+
+
+def _offline() -> bool:
+    return os.environ.get(PRICE_SOURCE_ENV_VAR, "").strip().lower() == "fake"
+
+
+@st.cache_data(ttl=_UNIVERSE_TTL_SECONDS, show_spinner=False)
+def load_universe(name: str) -> Universe:
+    """Crawled ticker universe (index members / screener), cached for a day.
+    Offline mode (``MARKOV_PRICE_SOURCE=fake``) never touches the network."""
+    if _offline():
+        return universe.fallback_universe(name)
+    return universe.load_universe(name)
+
+
+@st.cache_data(ttl=_SEARCH_TTL_SECONDS, show_spinner=False)
+def search_listings(query: str) -> tuple[Listing, ...]:
+    """Cached Yahoo symbol search; empty in offline mode."""
+    if _offline():
+        return ()
+    return universe.search_listings(query)
