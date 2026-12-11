@@ -6,3 +6,11 @@ data/results.json
 .streamlit/
 # 별도 저장소로 분리됨 → github.com/artstock805/my-research-agent
 my-research-agent/
+
+# 이 저장소와 상관없는 작업 폴더·내려받은 파일 (2026-12-11 정리)
+movieSelecion/
+my-graph-agent/
+trading-dashboard/
+*.zip
+.mcp.json
+markov-regime-v2/.claude/
